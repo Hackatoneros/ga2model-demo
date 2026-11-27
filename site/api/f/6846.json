@@ -1,0 +1,1 @@
+{"tag": "BOMBA-GA2", "rev": "rev0", "path": "package.shaft_height", "value": 791.0, "unit": "mm", "confidence": 0.57, "method": "derived", "checks": ["derived: lowest terminal point -641 below the shaft + 150"], "filled_by": "lowest terminal point -641 below the shaft + 150; input: D3 D3", "clusters": []}

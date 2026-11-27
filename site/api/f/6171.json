@@ -1,0 +1,1 @@
+{"tag": "BF-V-0016", "rev": "rev1", "path": "nozzles.L2.location", "value": "shell", "unit": null, "confidence": 0.332, "method": "derived", "checks": ["derived: elevation vs tangent lines"], "filled_by": "elevation vs tangent lines; input: L2: unlabelled flange drawn at EL.+285 on its side (270°), which one by mark order", "clusters": []}

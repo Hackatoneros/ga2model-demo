@@ -1,0 +1,1 @@
+{"tag": "BP-T-710", "rev": "rev2", "path": "heads.top.depth", "value": 31.2, "unit": "mm", "confidence": 0.19, "method": "derived", "checks": ["derived: conical: depth = 0.03125 x ID"], "filled_by": "conical: depth = 0.03125 x ID", "clusters": []}

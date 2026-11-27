@@ -1,0 +1,1 @@
+{"tag": "COMPRESOR-GA1", "rev": "rev0", "path": "package.shaft_height", "value": 1700.0, "unit": "mm", "confidence": 0.19, "method": "derived", "checks": ["derived: 0.4 of the height over the base"], "filled_by": "0.4 of the height over the base", "clusters": []}

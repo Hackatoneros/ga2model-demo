@@ -1,0 +1,3008 @@
+{
+  "tag": "BF-C-0001",
+  "from_revision": "rev1",
+  "to_revision": "rev2",
+  "changes": [
+    {
+      "path": "design.code",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "ASME VIII DIV 1 ED.2023",
+        "unit": null,
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              30.362030029296875,
+              1026.8782958984375,
+              329.5921630859375,
+              1035.6146240234375
+            ],
+            "cell": null,
+            "raw_text": "DESIGN CODE: ASME VIII DIV 1 ED.2023",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "mechanical",
+        "process"
+      ],
+      "summary": "design.code first stated in rev2: ASME VIII DIV 1 ED.2023"
+    },
+    {
+      "path": "weights.empty",
+      "kind": "modified",
+      "old": {
+        "value": 106818.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              556.7999877929688,
+              1221.2550048828125,
+              837.3673095703125,
+              1232.10107421875
+            ],
+            "cell": null,
+            "raw_text": "Empty Weight: 106818 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 107677.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              559.4400024414062,
+              1202.699951171875,
+              813.3638916015625,
+              1214.2960205078125
+            ],
+            "cell": null,
+            "raw_text": "Empty Weight: 107677 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 859.0,
+      "unit": "kg",
+      "disciplines": [
+        "civil",
+        "structural"
+      ],
+      "summary": "weights.empty +859 kg (106818 kg -> 107677 kg)"
+    },
+    {
+      "path": "weights.operating",
+      "kind": "modified",
+      "old": {
+        "value": 135178.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              556.7999877929688,
+              1243.6954345703125,
+              837.3652954101562,
+              1254.54150390625
+            ],
+            "cell": null,
+            "raw_text": "Operating Weight: 135178 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 184765.0 kg (GAD_BF-C-0001_rev1.pdf)",
+          "ok: empty < operating"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 165288.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              559.4400024414062,
+              1226.576171875,
+              813.3699951171875,
+              1238.1722412109375
+            ],
+            "cell": null,
+            "raw_text": "Operating Weight: 165288 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 218252.0 kg (GAD_BF-C-0001_rev2.pdf)",
+          "ok: empty < operating"
+        ],
+        "review": "draft"
+      },
+      "delta": 30110.0,
+      "unit": "kg",
+      "disciplines": [
+        "civil",
+        "structural"
+      ],
+      "summary": "weights.operating +30110 kg (135178 kg -> 165288 kg)"
+    },
+    {
+      "path": "shell.courses.1.length",
+      "kind": "modified",
+      "old": {
+        "value": 6833.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              162.72999572753906,
+              227.43101501464844,
+              1945.875,
+              363.56898498535156
+            ],
+            "cell": null,
+            "raw_text": "shell outline drawn to the scale of the tangent length dimension",
+            "method": "vector",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 7093.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.72000122070312,
+              227.39999389648438,
+              1945.919921875,
+              363.6000061035156
+            ],
+            "cell": null,
+            "raw_text": "shell outline drawn to the scale of the tangent length dimension",
+            "method": "vector",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": 260.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.1.length +260 mm (6833 mm -> 7093 mm)"
+    },
+    {
+      "path": "shell.courses.2.length",
+      "kind": "modified",
+      "old": {
+        "value": 1644.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              162.72999572753906,
+              227.43101501464844,
+              1945.875,
+              363.56898498535156
+            ],
+            "cell": null,
+            "raw_text": "shell outline drawn to the scale of the tangent length dimension",
+            "method": "vector",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 1384.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.72000122070312,
+              227.39999389648438,
+              1945.919921875,
+              363.6000061035156
+            ],
+            "cell": null,
+            "raw_text": "shell outline drawn to the scale of the tangent length dimension",
+            "method": "vector",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -260.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.2.length -260 mm (1644 mm -> 1384 mm)"
+    },
+    {
+      "path": "nozzles.A1.flange_type",
+      "kind": "modified",
+      "old": {
+        "value": "IRN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1362.3544921875,
+              1444.1702880859375,
+              1372.9906005859375,
+              1451.716552734375
+            ],
+            "cell": null,
+            "raw_text": "IRN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "WN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1358.2890625,
+              1422.9390869140625,
+              1377.3602294921875,
+              1430.4869384765625
+            ],
+            "cell": null,
+            "raw_text": "WNRF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A1.flange_type: IRN -> WN"
+    },
+    {
+      "path": "nozzles.A2.schedule",
+      "kind": "modified",
+      "old": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1493.73828125,
+              1454.8504638671875,
+              1515.69580078125,
+              1462.396728515625
+            ],
+            "cell": null,
+            "raw_text": "SCH 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH160",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1491.4766845703125,
+              1433.6192626953125,
+              1517.4796142578125,
+              1441.1671142578125
+            ],
+            "cell": null,
+            "raw_text": "SCH 160",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A2.schedule: SCH80 -> SCH160"
+    },
+    {
+      "path": "nozzles.A3.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 21750.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1159.419921875,
+              175.0492401123047,
+              1254.7933349609375,
+              186.07699584960938
+            ],
+            "cell": null,
+            "raw_text": "A3: +15550 TO T.L. A3",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 15550.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 22300.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1162.199951171875,
+              173.04978942871094,
+              1257.7032470703125,
+              182.93133544921875
+            ],
+            "cell": null,
+            "raw_text": "A3: +16100 TO T.L.",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 16100.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 550.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A3.elevation +550 mm (21750 mm -> 22300 mm)"
+    },
+    {
+      "path": "nozzles.A5.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 6700.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1796.1156005859375,
+              417.8012390136719,
+              1880.3304443359375,
+              428.8289794921875
+            ],
+            "cell": null,
+            "raw_text": "A5: +500 TO T.L. A5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 500.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 6820.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1789.917724609375,
+              419.0497741699219,
+              1874.253662109375,
+              428.93133544921875
+            ],
+            "cell": null,
+            "raw_text": "A5: +620 TO T.L.",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 620.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 120.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A5.elevation +120 mm (6700 mm -> 6820 mm)"
+    },
+    {
+      "path": "nozzles.A6.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 336.0,
+        "unit": "deg",
+        "confidence": 0.399,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1389.3330078125,
+              456.32025146484375,
+              1401.4263916015625,
+              467.3479919433594
+            ],
+            "cell": null,
+            "raw_text": "A6: 336° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 336.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              1270.1765819482,
+              497.5691390978274,
+              1646.2272102640757,
+              873.6197674137029
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 90 deg (GAD_BF-C-0001_rev1.pdf)"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 90.0,
+        "unit": "deg",
+        "confidence": 0.426,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1479.719970703125,
+              151.80978393554688,
+              1491.813720703125,
+              161.6913299560547
+            ],
+            "cell": null,
+            "raw_text": "A6: 90° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 90.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              99.3010196685791,
+              -168.8281078338623,
+              995.3010196685791,
+              727.1718921661377
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 320 deg (GAD_BF-C-0001_rev2.pdf)"
+        ],
+        "review": "draft"
+      },
+      "delta": -246.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A6.orientation -246 deg (336 deg -> 90 deg)"
+    },
+    {
+      "path": "nozzles.A6.cover",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "blind_flange",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1776.9256591796875,
+              1476.2191162109375,
+              1831.319580078125,
+              1483.7669677734375
+            ],
+            "cell": null,
+            "raw_text": "With Blind Flange",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A6.cover first stated in rev2: blind_flange"
+    },
+    {
+      "path": "nozzles.A7.service",
+      "kind": "modified",
+      "old": {
+        "value": "Start-up connection",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1646.4869384765625,
+              1625.2130126953125,
+              1707.697021484375,
+              1632.75927734375
+            ],
+            "cell": null,
+            "raw_text": "Start-up connection",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Start-up connection DESCRIPTION",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1646.484619140625,
+              1625.3790283203125,
+              1707.712890625,
+              1649.333740234375
+            ],
+            "cell": null,
+            "raw_text": "Start-up connection DESCRIPTION",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1646.484619140625,
+              1625.3790283203125,
+              1707.712890625,
+              1632.9268798828125
+            ],
+            "cell": null,
+            "raw_text": "Start-up connection",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A7.service: Start-up connection -> Start-up connection DESCRIPTION"
+    },
+    {
+      "path": "nozzles.B1.service",
+      "kind": "modified",
+      "old": {
+        "value": "Overhead vapor outlet (HOLD) 1",
+        "unit": null,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1630.3895263671875,
+              1508.1214599609375,
+              1733.46875,
+              1515.667724609375
+            ],
+            "cell": null,
+            "raw_text": "Overhead vapor outlet (HOLD) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Overhead vapor outlet (HOLD)",
+        "unit": null,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1630.43798828125,
+              1486.8992919921875,
+              1723.7965087890625,
+              1494.4471435546875
+            ],
+            "cell": null,
+            "raw_text": "Overhead vapor outlet (HOLD)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B1.service: Overhead vapor outlet (HOLD) 1 -> Overhead vapor outlet (HOLD)"
+    },
+    {
+      "path": "nozzles.L1.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 25.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1580.487060546875,
+              467.5992431640625,
+              1648.522705078125,
+              478.6269836425781
+            ],
+            "cell": null,
+            "raw_text": "L1: 25° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              1270.1765819482,
+              497.5691390978274,
+              1646.2272102640757,
+              873.6197674137029
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 292.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1157.1597900390625,
+              565.8097534179688,
+              1202.1336669921875,
+              575.6912841796875
+            ],
+            "cell": null,
+            "raw_text": "L1: 292° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              787.5677841165563,
+              422.2069409400757,
+              1237.8746857740807,
+              872.5138425976
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 267.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L1.orientation +267 deg (25 deg -> 292 deg)"
+    },
+    {
+      "path": "nozzles.L2.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 25.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1609.0460205078125,
+              467.5992431640625,
+              1648.522705078125,
+              478.6269836425781
+            ],
+            "cell": null,
+            "raw_text": "L2: 25° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              1270.1765819482,
+              497.5691390978274,
+              1646.2272102640757,
+              873.6197674137029
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 292.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1157.1597900390625,
+              565.8097534179688,
+              1230.693603515625,
+              575.6912841796875
+            ],
+            "cell": null,
+            "raw_text": "L2: 292° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              787.5677841165563,
+              422.2069409400757,
+              1237.8746857740807,
+              872.5138425976
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 267.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L2.orientation +267 deg (25 deg -> 292 deg)"
+    },
+    {
+      "path": "nozzles.L5.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 335.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1251.9410400390625,
+              451.76025390625,
+              1325.5914306640625,
+              462.7879943847656
+            ],
+            "cell": null,
+            "raw_text": "L5: 335° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              1270.1765819482,
+              497.5691390978274,
+              1646.2272102640757,
+              873.6197674137029
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 305.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1166.039794921875,
+              513.48974609375,
+              1211.013671875,
+              523.3712768554688
+            ],
+            "cell": null,
+            "raw_text": "L5: 305° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              787.5677841165563,
+              422.2069409400757,
+              1237.8746857740807,
+              872.5138425976
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -30.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L5.orientation -30 deg (335 deg -> 305 deg)"
+    },
+    {
+      "path": "nozzles.L6.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 335.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1251.9410400390625,
+              451.76025390625,
+              1296.9114990234375,
+              462.7879943847656
+            ],
+            "cell": null,
+            "raw_text": "L6: 335° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              787.7573402795616,
+              422.4435823239305,
+              1237.6379354634605,
+              872.3241775078295
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 305.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1166.039794921875,
+              513.48974609375,
+              1239.693603515625,
+              523.3712768554688
+            ],
+            "cell": null,
+            "raw_text": "L6: 305° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              787.5677841165563,
+              422.2069409400757,
+              1237.8746857740807,
+              872.5138425976
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -30.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L6.orientation -30 deg (335 deg -> 305 deg)"
+    },
+    {
+      "path": "nozzles.M4.flange_type",
+      "kind": "modified",
+      "old": {
+        "value": "LWN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1356.4661865234375,
+              1582.6221923828125,
+              1378.6568603515625,
+              1590.16845703125
+            ],
+            "cell": null,
+            "raw_text": "LWNRF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "WN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1358.28857421875,
+              1582.7791748046875,
+              1377.3597412109375,
+              1590.3270263671875
+            ],
+            "cell": null,
+            "raw_text": "WNRF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M4.flange_type: LWN -> WN"
+    },
+    {
+      "path": "nozzles.M6.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 37100.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              372.3700866699219,
+              411.6812438964844,
+              468.58837890625,
+              422.708984375
+            ],
+            "cell": null,
+            "raw_text": "M6: M6 +30900 TO T.L.",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 30900.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 36950.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              372.3599853515625,
+              412.9297790527344,
+              481.12554931640625,
+              422.81134033203125
+            ],
+            "cell": null,
+            "raw_text": "M6: +30750 TO T.L. 5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 30750.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 6200 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": -150.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M6.elevation -150 mm (37100 mm -> 36950 mm)"
+    },
+    {
+      "path": "nozzles.V1.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 0.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              502.4399108886719,
+              512.71826171875,
+              514.5332641601562,
+              523.7460327148438
+            ],
+            "cell": null,
+            "raw_text": "V1: 0° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 0.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              97.30123710632324,
+              -171.430082321167,
+              997.3012371063232,
+              728.569917678833
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 270.0,
+        "unit": "deg",
+        "confidence": 0.55,
+        "sources": [
+          {
+            "document": "GAD_BF-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              82.68009948730469,
+              266.52978515625,
+              94.7738265991211,
+              276.4113464355469
+            ],
+            "cell": null,
+            "raw_text": "V1: 270° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 270.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              99.3010196685791,
+              -168.8281078338623,
+              995.3010196685791,
+              727.1718921661377
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 270.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.V1.orientation +270 deg (0 deg -> 270 deg)"
+    }
+  ],
+  "text_changes": [
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "Scale:",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Scale: Denomination: Dwg size :",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VESSEL UNITS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REFERENCE REFERENCIA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CLIENT REFERENCE CLIENT REFERENCE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESCRIPTION DESCRIPCIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESIGN CODE CÓDIGO DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SERVICE SERVICIO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FATIGUE LOADS N/A CARGAS A FATIGA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL DESIGN PRESSURE 8,26 (8,1) kg/cm2(bar) PRESIÓN INTERIOR DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL DESIGN TEMPERATURE 380 ºC TEMPERATURA DE DISEÑO A PRESIÓN INTERIOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL DESIGN PRESSURE FV kg/cm2(bar) PRESIÓN EXTERIOR DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL DESIGN TEMPERATURE 380 ºC TEMPERATURA DE DISEÑO A PRESIÓN EXTERIOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MINIMUM DESIGN METAL TEMPERATURE -10ºC at 8,26 kg/cm2 ºC TEMPERATURA DE DISEÑO MÍNIMA DEL METAL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MAXIMUM ALLOWABLE WORKING PRESSURE 10,4 (10,2) kg/cm2(bar) PRESIÓN MÁXIMA DE TRABAJO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TEMPERATURE FOR MAWP 380 ºC TEMPERATURA DE MAWP",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HYDROSTATIC TEST PRESSURE WORKSHOP 15,8 (15,5) kg/cm2(bar) PRESIÓN DE PRUEBA HIDRAULICA TALLER",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HYDROSTATIC TEST PRESSURE FIELD 12,4 (12,2) kg/cm2(bar) PRESIÓN DE PRUEBA HIDRAULICA CAMPO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLUID FLUIDO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL AND HEADS CORROSION 3,2 (NO CLAD) / 0 (CLAD) mm CORROSION CUERPO Y FONDOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT CORROSION 1,5 mm CORROSION FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ANCHOR BOLTS CORROSION 3 (DIA) mm CORROSION PERNOS ANCLAJE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REMOVABLE INTERNAL CORROSION (CS) 1,6 (Each face) mm CORROSION INTERNOS REMOVIBLES (A.C)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REMOVABLE INTERNAL CORROSION (SS) 0 mm CORROSION INTERNOS REMOVIBLES (A.I)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WELDED INTERNAL CORROSION (CS) 3,2 (Each face) mm CORROSION INTERNOS SOLDADOS (A.C)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WELDED INTERNAL CORROSION (SS) 0 mm CORROSION INTERNOS SOLDADOS (A.I)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VOLUME 125 (125000) m3 (l) VOLUMEN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "RADIOGRAPHIC EXAMINATION EXAMEN RADIOGRAFICO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "JOINT EFFICIENCY 1 EFICIENCIA DE UNIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OPERATING PRESSURE 5,8 (5,7) kg/cm2(bar) PRESION DE OPERACIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OPERATING TEMPERATURE 334 ºC TEMPERATURA DE OPERACIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "POST WELD HEAT TREATMENT TRATAMIENTO TERMICO POST SOLDADURA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MATERIAL IMPACT TEST IMPACTOS A LOS MATERIALES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASME STAMP ESTAMPADO ASME",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NATIONAL BOARD REGISTRATION REGISTRO DEL NATIONAL BOARD",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CE STAMP (PED DIRECTIVE 2014/68) MARCADO CE (PED DIRECTIVA 2014/68)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PED CATEGORY / MODULE PED CATEGORIA / MODULO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PAINT PINTURA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INSULATION AISLAMIENTO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FIREPROOFING IGNIFUCADO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SEISMIC LOADS CARGAS DE SISMO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WIND LOADS CARGAS DE VIENTO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "IV / G",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FULL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASCE-7-22- BASIC WIND SPEED & EXPOSURE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CATEGORY: 45 m/s, C",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ESP /",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT (NON INSULATED AREA) = SYSTEM 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT (INSULATED AREA) = SYSTEM 5",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VESSEL = SYSTEM 5",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "240mm/HEAT CONSERVATION/200 kg/m3",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "50mm IN / 50mm OUT / 2400 kg/m3",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EUROCODE-8 / NCSR-22",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ag= 0.1794, S= 1.27, TB= 0.08905, Tc=",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "0.44525",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WET H2S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HC+H2O+H2+HXS+CO2+CO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "STRIPPER",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESIGN DATA/DATOS DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BF-C-0001",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASME VIII DIV 1 ED.2023",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HEADS FONDOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL CUERPO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORGINGS FORJAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PIPES TUBERIA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ELBOWS CODOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE FLANGES BRIDAS DE CONEXIONES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL ATTACHMENT ELEMENTOS EXTERNOS SOLDADOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL SUPPORT RINGS ANILLOS DE SOPORTE INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL PIPE TUBERIA INTERNA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MAIN FLANGES GASKETS JUNTAS DE BRIDAS PRINCIPALES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL GASKETS JUNTAS BRIDAS INTERNAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MAIN FLANGES BOLTS PERNOS DE BRIDAS PRINCIPALES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MAIN FLANGES NUTS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL BOLTS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL NUTS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BASE RING AND CHAIR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ANCHOR BOLTS (BY OTHERS)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SS410 (CLADDED SECTION) / SA-516 Gr60N (UNCLADDED SECTION)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MATERIAL SPECIFICATION",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr60N / SA-516 Gr60N + SS-410S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr60N / SA-516 Gr60N + SS-410S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-105N / SA-105N + W.O 410S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-106 Gr.BN / SA-106 Gr.BN + W.O 410S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-234 WPBN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-105N / SA-105N + W.O 410S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr60N",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SS410 (CLADDED SECTION) / C.S. (UNCLADDED SECTION)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "S355JR PERNOS DE ANCLAJE (POR OTROS)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr60N FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "S-275JR ANILLO FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TUERCAS DE BRIDAS PRINCIPALES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PERNOS INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TUERCAS INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SS316L SPIRAL WOUND GRAPHITE FILLED WITH 3mm SS316L INNER RING AND CS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OUTER RING (UNCLADDED SECTION)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SS410S SPIRAL WOUND GRAPHITE FILLED WITH 3mm SS316L INNER RING AND CS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OUTER RING (CLADDED SECTION)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-193 Gr.B7M",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-194 GrHM",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PTFE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE QUANTITY",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOMINAL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SIZE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TYPE FACE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLANGE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "STANDARD",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "RATING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SCHEDULE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "THICKNESS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PROJECTION DESCRIPTION REMARKS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A1 1 14\" WNRF RF B16.5 #600 SCH 120 / IRN 1520 Feed inlet W/ Inlet Device",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A2 1 3\" WNRF RF B16.5 #300 SCH 160 1480 Reflux inlet W/ Liquid Inlet Device",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A3 1 2\" LWNRF RF B16.5 #300 16,6 1480 MP steam inlet",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A4 1 4\" WNRF RF B16.5 #300 SCH 120 1480 BF-E-0029 reboiler vapor return",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A5 1 20\" WNRF RF B16.5 #300 SCH 40 1900 BF-E-0029 reboiler liquid return",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A6 1 3\" WNRF RF B16.5 #300 SCH 160 1480 Spare nozzle With Blind Flange",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B1 1 12\" WNRF RF B16.5 #300 SCH 80 SEE DWG Overhead vapor outlet (HOLD)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B2 1 10\" WNRF RF B16.5 #300 SCH 80 SEE DWG Stripped oil outlet W/ Vortex Breaker",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B3 1 18\" WNRF RF B16.5 #300 SCH 60 1530 BF-E-0029 reboiler draw-off",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L1-3-5 3 2\" LWNRF RF B16.5 #300 16,76 1800 Level instruments",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L2-4-6 3 2\" LWNRF RF B16.5 #300 16,6 1800 Level instruments",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L7 1 2\" LWNRF RF B16.5 #300 16,76 1800 Stand Pipe",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L8 1 2\" LWNRF RF B16.5 #300 16,6 1800 Stand Pipe",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "T1 1 1 1/2\" LWNRF RF B16.5 #300 16 1480 Temperature instrument",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "M1-3; M5-6 5 24\" WNRF RF B16.5 #300 SCH 40 1580 Manholes With Blind flange & Davit",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "M4 1 24\" WNRF RF B16.5 #300 SCH 40 1900 Manhole With Blind flange & Davit",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "P1-4 4 2\" LWNRF RF B16.5 #300 16,6 1480 Pressure instruments",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "V1 1 3\" WNRF RF B16.5 #300 SCH 160 SEE DWG Vent With Blind flange",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "U1 1 3\" WNRF RF B16.5 #300 SCH 160 1800 Utility connection With Blind flange",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A7 1 3\" WNRF RF B16.5 #300 SCH 160 1800 Start-up connection",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE QUANTITY",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOMINAL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SIZE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TYPE FACE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLANGE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "STANDARD",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "RATING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SCHEDULE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "THICKNESS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PROJECTION DESCRIPTION REMARKS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Título del Documento Nº Do",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "GENERAL ARRANGEMENT WITH DIMENSIONS AND LOADING DATA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MANHOLE COVER & HINGE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT DETAIL DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "GENERAL DISPOSITION OF INTERNALS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNALS DETAIL DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNALS DETAIL DRAWING II",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT TEMPLATE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INSULATION SUPPORTS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PLATFORM AND LADDER DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PLATFORM AND LADDER CLIPS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PIPING SUPPORT CLIPS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NAMEPLATE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TRANSPORT DRAWING ±FA ±FC ±FL ±MC ±ML ±MT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "N N N kN.m kN·m kN·m",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A1 21141 25898 25898 25,91 25,91 36,65",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A2 / A7 1521 1864 1864 0,58 0,58 0,83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A3 981 1226 1226 0,25 0,25 0,35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A4 2158 2649 2649 1,09 1,09 1,54",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A5 21827 26732 26732 35,39 35,39 50,04",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B3 20846 25555 25555 29,44 29,44 41,64",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L7/8 981 1226 1226 0,25 0,25 0,35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE LOADS SHOWN ON THIS TABLE CORRESPONDS TO DESIGN LOADS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORCES AND MOMENTS ARE APPLIED ON NOZZLE INTERSECTION WITH SHELL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "P Vc/F1 Vl/F2 Mc/M1 Ml/M2 Mt FR MR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "N N N kN·m kN·m kN·m N kN·m",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B1 10693 13096 13096 13,32 13,32 18,84 18521 18,84",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B2 10938 13391 13391 11,90 11,90 16,82 18937 16,83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "V1 1521 1864 1864 0,58 0,58 0,83 2636 0,82",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE LOADS SHOWN ON THIS TABLE CORRESPONDS TO DESIGN LOADS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORCES AND MOMENTS ARE APPLIED ON NOZZLE INTERSECTION WITH SHELL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1.- Nº REQUIRED: 1 1.- CANTIDAD DE EQUIPOS: 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "2.- DIMENSIONS ARE IN mm. UNLESS OTHERWISE SPECIFIED. 2.- MIENTRAS NO SE INDIQUE LO CONTRARIO TODAS LAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DIMENSIONES SON EN mm.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "3.- ALL THICKNESS SHOWED ARE MINIMUN AFTER",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORMING.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "3.- TODOS LOS ESPESORES INDICADOS SE ENTIENDEN MINIMOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESPUES DE CONFORMADOS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "4.- EXCEPT OTHERWISE INDICATED, NOZZLE PROJECTIONS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHALL BE MEASURED FROM THE CENTERLINE OF THE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EQUIPMENT AND/OR THE TANGENT LINE OF THE HEAD",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TO THE FLANGE FACING.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "4.- MIENTRAS NO SE INDIQUE LO CONTRARIO, LAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PROYECCIONES DE LAS CONEXIONES SE MEDIRAN DESDE EL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EJE DEL EQUIPO Y/O LINEA DE TANGENCIA DEL FONDO, A LA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CARA DE ACOPLAMIENTO DE LA BRIDA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "5.- FLANGE HOLES SHALL STRADDLE CENTER LINE TO THE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EQUIPMENT MAIN AXIS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "5.- LOS TALADROS DE LAS BRIDAS SE SITUARAN DESFASADOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SIMETRICAMENTE DE LOS EJES PRINCIPALES DEL EQUIPO.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "6.- ALL WELD SEAMS TO BE CONTINUOUS FILLET UNLLESS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OTHERWISE NOTED.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "6.- TODOS LOS CORDONES DE SOLDADURA SERAN CONTINUOS",
+      "similar": "",
+      "similarity": 0.0
+    }
+  ],
+  "notes": [
+    "2 value(s) first stated in rev2: not read in rev1, either left open there or missed by the reading; check before treating them as design changes"
+  ]
+}

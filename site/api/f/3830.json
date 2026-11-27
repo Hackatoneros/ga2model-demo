@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev1", "path": "heads.bottom.depth", "value": 1037.5, "unit": "mm", "confidence": 0.779, "method": "derived", "checks": ["derived: ellipsoidal_2_1: depth = 0.25 x ID"], "filled_by": "ellipsoidal_2_1: depth = 0.25 x ID; input: TIPO DE FONDOS: Semi elliptical 2:1", "clusters": []}

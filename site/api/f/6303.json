@@ -1,0 +1,1 @@
+{"tag": "BF-V-0016", "rev": "rev2", "path": "heads.top.depth", "value": 0.0, "unit": "mm", "confidence": 0.779, "method": "derived", "checks": ["derived: flat: depth = 0.0 x ID"], "filled_by": "flat: depth = 0.0 x ID; input: TOP FLANGE COVER 4", "clusters": []}

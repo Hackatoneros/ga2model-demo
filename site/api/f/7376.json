@@ -1,0 +1,1 @@
+{"tag": "BP-T-710", "rev": "rev2", "path": "shell.thickness", "value": 8.0, "unit": "mm", "confidence": 0.836, "method": "derived", "checks": ["derived: shell courses: thickness of most of the length"], "filled_by": "shell courses: thickness of most of the length; input: 1. 2430W x 13 Thk", "clusters": []}

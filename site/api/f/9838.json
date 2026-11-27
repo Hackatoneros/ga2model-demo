@@ -1,0 +1,1195 @@
+{
+  "tag": "COMPRESOR-GA1",
+  "from_revision": "rev0",
+  "to_revision": "rev1",
+  "changes": [
+    {
+      "path": "package.width",
+      "kind": "modified",
+      "old": {
+        "value": 4600.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1489.72705078125,
+              1974.892578125,
+              1508.345947265625,
+              2102.501953125
+            ],
+            "cell": null,
+            "raw_text": "4600 (BASE FRAME)",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 4510.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1484.64697265625,
+              1986.5216064453125,
+              1503.265869140625,
+              2111.938232421875
+            ],
+            "cell": null,
+            "raw_text": "4510 (BASE FRAME)",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -90.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical"
+      ],
+      "summary": "package.width -90 mm (4600 mm -> 4510 mm)"
+    },
+    {
+      "path": "package.shaft_offset",
+      "kind": "modified",
+      "old": {
+        "value": 800.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1455.2523193359375,
+              1904.5140380859375,
+              1475.5675048828125,
+              2060.974853515625
+            ],
+            "cell": null,
+            "raw_text": "1500 3100",
+            "method": "vector",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 845.0,
+        "unit": "mm",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1455.7401123046875,
+              1907.5872802734375,
+              1475.5675048828125,
+              2060.974853515625
+            ],
+            "cell": null,
+            "raw_text": "1410 3100",
+            "method": "vector",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 45.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical"
+      ],
+      "summary": "package.shaft_offset +45 mm (800 mm -> 845 mm)"
+    },
+    {
+      "path": "nozzles.781.service",
+      "kind": "modified",
+      "old": {
+        "value": "GAS 1ST STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1177.6229248046875,
+              2800.66552734375,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "GAS 1ST STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "PROCESS GAS 1ST STAGE INLET",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              2636.530029296875,
+              1177.6229248046875,
+              2842.115478515625,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "PROCESS GAS 1ST STAGE INLET",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.781.service: GAS 1ST STAGE -> PROCESS GAS 1ST STAGE INLET"
+    },
+    {
+      "path": "nozzles.781.x",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 5868.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1132.9200439453125,
+              1759.3946533203125,
+              1151.9219970703125,
+              1774.9219970703125
+            ],
+            "cell": null,
+            "raw_text": "781",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1103.1800537109375,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.781.x first stated in rev1: 5868 mm"
+    },
+    {
+      "path": "nozzles.781.y",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1132.9200439453125,
+              1759.3946533203125,
+              1151.9219970703125,
+              1774.9219970703125
+            ],
+            "cell": null,
+            "raw_text": "781",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1103.1800537109375,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.781.y first stated in rev1: 0 mm"
+    },
+    {
+      "path": "nozzles.782.service",
+      "kind": "modified",
+      "old": {
+        "value": "GAS 1ST STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1197.4630126953125,
+              2800.66552734375,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "GAS 1ST STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "PROCESS GAS 1ST STAGE OUTLET",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              2636.530029296875,
+              1197.4630126953125,
+              2855.446533203125,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "PROCESS GAS 1ST STAGE OUTLET",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.782.service: GAS 1ST STAGE -> PROCESS GAS 1ST STAGE OUTLET"
+    },
+    {
+      "path": "nozzles.783.service",
+      "kind": "modified",
+      "old": {
+        "value": "GAS 2ND STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1217.31298828125,
+              2803.0654296875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "GAS 2ND STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "PROCESS GAS 2ND STAGE MP INLET",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              2636.530029296875,
+              1217.31298828125,
+              2870.310302734375,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "PROCESS GAS 2ND STAGE MP INLET",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.783.service: GAS 2ND STAGE -> PROCESS GAS 2ND STAGE MP INLET"
+    },
+    {
+      "path": "nozzles.784.service",
+      "kind": "modified",
+      "old": {
+        "value": "GAS 2ND STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1237.1529541015625,
+              2803.0654296875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "GAS 2ND STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "PROCESS GAS 2ND STAGE MP OUTLET",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev1.pdf",
+            "page": 1,
+            "bbox": [
+              2636.530029296875,
+              1237.1529541015625,
+              2883.641357421875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "PROCESS GAS 2ND STAGE MP OUTLET",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.784.service: GAS 2ND STAGE -> PROCESS GAS 2ND STAGE MP OUTLET"
+    }
+  ],
+  "text_changes": [
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "COMPRESSOR 32795 kg",
+      "similar": "COMPRESSOR 36136 kg",
+      "similarity": 0.7894736842105263
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "SGP 2450 kg",
+      "similar": "SGP 3250 kg",
+      "similarity": 0.9090909090909091
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "BASE PLATE 21350 kg",
+      "similar": "BASE PLATE 21000 kg",
+      "similarity": 0.8947368421052632
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "COMPRESSOR 49215 kg",
+      "similar": "COMPRESSOR 48850 kg",
+      "similarity": 0.8421052631578947
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "GEAR 7180 kg",
+      "similar": "GEAR 7000 kg",
+      "similarity": 0.8333333333333334
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "TOTAL COMPRESSOR SKID WEIGHT 83195 kg",
+      "similar": "TOTAL COMPRESSOR SKID WEIGHT 83600 kg",
+      "similarity": 0.918918918918919
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* 659",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "8200 610 1718",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR 5018 610 1718",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-K101E-T002",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "MOTOR",
+      "similar": "MOTOR GEAR",
+      "similarity": 0.6666666666666666
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-KM101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "GEAR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-KX101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "D18R9S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "D18R9S 171-K101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BY CLIENT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BY CLIENT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-K101E-T002",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "(BASE FRAME) 8000 BY CONTRACTOR",
+      "similar": "(BASE FRAME) 8000 * 731",
+      "similarity": 0.7037037037037037
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* (FOUNDATION) 18000",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "(HOLD) 5000",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR (FOUNDATION)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "5200",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "5) REFER TO \"FOUNDATION INFORMATION\" FOR",
+      "similar": "6) REFER TO \"FOUNDATION INFORMATION\" FOR",
+      "similarity": 0.975
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "5) DESIGN AND DIMENSIONS (MARKED*) OF CONCRETE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "NEED TO BE DEFINED BY CUSTOMER.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "ATUAL DESIGN AND DIEMNSION ONLY FROM",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "ESTIMATED DESIGN.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "6) REFER TO \"FOUNDATION PLAN\" FOR DETAILS",
+      "similar": "7) REFER TO \"FOUNDATION PLAN\" FOR DETAILS",
+      "similarity": 0.975609756097561
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "7) REFER TO \"CABLE ROUTING PLAN\" FOR",
+      "similar": "8) REFER TO \"CABLE ROUTING PLAN\" FOR",
+      "similarity": 0.9722222222222222
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "8) REFER TO \"OIL COOLER\" FOR DETAILS",
+      "similar": "9) REFER TO \"OIL COOLER\" FOR DETAILS",
+      "similarity": 0.9722222222222222
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "9) REFER TO \"OIL COOLER\" AND \"OIL UNIT\"",
+      "similar": "10) REFER TO \"OIL COOLER\" AND \"OIL UNIT\"",
+      "similarity": 0.9620253164556962
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "10) WEIGHT BASED ON MARKETING PHASE GA",
+      "similar": "11) WEIGHT BASED ON MARKETING PHASE GA",
+      "similarity": 0.9736842105263158
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "1365",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* 3800 * 1200 * 1200 * 4500",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BY CLIENT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1340",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "(HOLD) 4500",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "610 3961 1511",
+      "similar": "610 3950 1522",
+      "similarity": 0.6923076923076923
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* 18000",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* 1200 * 6400 * 1200 * 2300 * 1200 * 4500 * 1200",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "783 784",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BY CLIENT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BY CLIENT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "782 783",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-K101E-E001A",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "171-K101E-E001A",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "8469",
+      "similar": "8141 8469",
+      "similarity": 0.6153846153846154
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "REFERENCE DOCUMENTS:",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REFERENCE DOCUMENTS: Doc. No.: Customer Doc. No.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "Cable routing plan TBC By TR",
+      "similar": "Cable routing plan",
+      "similarity": 0.782608695652174
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "Piping plan TBC By TR",
+      "similar": "Piping plan",
+      "similarity": 0.6875
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "Foundation Information",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "LO Rundown Tank Drawing + Filling Station",
+      "similar": "LO Rundown Tank Drawing + Filling Statio",
+      "similarity": 0.9876543209876543
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "* 1405",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "1806",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "469 2830 3545",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR 2830 3545",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "WEIGHT TABLE SEE NOTE 10",
+      "similar": "WEIGHT TABLE SEE NOTE 11",
+      "similarity": 0.9583333333333334
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "2311",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B B B",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BY CONTRACTOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1806",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Typ, size, model Rated power Rated speed Machine serial number Rated capacity Min. operating speed Year built Min. allow. working temp. Max. continuous speed Unit Max. allow. working temp. First critical speed (as tested)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Purchaser identification Mass, compressor complete Second critical speed (calculated) Purchaser item no. Max. allow. working press. Trip speed casing",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 2,
+      "text": "LUBE OIL OVERHEAD TANK",
+      "similar": "LUBE OIL OVERHEAD",
+      "similarity": 0.8717948717948718
+    },
+    {
+      "kind": "removed",
+      "page": 2,
+      "text": "TANK",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 2,
+      "text": "171-K101E-T002",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 2,
+      "text": "171-KM101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 2,
+      "text": "171-KX101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 2,
+      "text": "171-K101E",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 2,
+      "text": "171-K101E-E001A",
+      "similar": "",
+      "similarity": 0.0
+    }
+  ],
+  "notes": [
+    "2 value(s) first stated in rev1: not read in rev0, either left open there or missed by the reading; check before treating them as design changes"
+  ]
+}

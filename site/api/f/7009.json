@@ -1,0 +1,2480 @@
+{
+  "tag": "BP-T-710",
+  "from_revision": "rev1",
+  "to_revision": "rev2",
+  "changes": [
+    {
+      "path": "nozzles.MW5",
+      "kind": "added",
+      "old": null,
+      "new": {
+        "value": 750.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              164.16000366210938,
+              579.7766723632812,
+              168.92910766601562,
+              585.6015625
+            ],
+            "cell": null,
+            "raw_text": "30",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.MW5 added: 750 DN"
+    },
+    {
+      "path": "nozzles.N10",
+      "kind": "removed",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": null,
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N10 removed (was None)"
+    },
+    {
+      "path": "nozzles.N11",
+      "kind": "removed",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": null,
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N11 removed (was None)"
+    },
+    {
+      "path": "shell.thickness",
+      "kind": "modified",
+      "old": {
+        "value": 6.0,
+        "unit": "mm",
+        "confidence": 0.836,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4396743774414,
+              483.5696105957031,
+              135.77354431152344,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "shell courses: thickness of most of the length; input: 1. 2500W x 14 Thk",
+            "method": "derived",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4396743774414,
+              483.5696105957031,
+              135.77354431152344,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "1. 2500W x 14 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              166.19992065429688,
+              483.5696105957031,
+              213.53350830078125,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "2. 2500W x 12 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              243.95989990234375,
+              483.5696105957031,
+              291.2934875488281,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "3. 2500W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              321.7198791503906,
+              483.5696105957031,
+              369.0534362792969,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "4. 2500W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              399.4798583984375,
+              483.5696105957031,
+              444.1883239746094,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "5. 2500W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4399642944336,
+              493.28961181640625,
+              133.14845275878906,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "6. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              166.19992065429688,
+              493.28961181640625,
+              210.90843200683594,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "7. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              243.95989990234375,
+              493.28961181640625,
+              288.66839599609375,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "8. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              321.7198791503906,
+              493.28961181640625,
+              366.4283447265625,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "9. 2000W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "derived: shell courses: thickness of most of the length"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.836,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              472.16571044921875,
+              132.6704559326172,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "shell courses: thickness of most of the length; input: 1. 2430W x 13 Thk",
+            "method": "derived",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              472.16571044921875,
+              132.6704559326172,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "1. 2430W x 13 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.24000549316406,
+              472.16571044921875,
+              210.09170532226562,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "2. 2430W x 11.5Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              237.1199951171875,
+              472.16571044921875,
+              282.40789794921875,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "3. 2430W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              312.0,
+              472.16571044921875,
+              354.79046630859375,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "4. 2430W x 9 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              386.8800048828125,
+              472.16571044921875,
+              429.6553649902344,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "5. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              481.645751953125,
+              130.1504669189453,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "6. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.24000549316406,
+              481.645751953125,
+              205.03045654296875,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "7. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              237.1199951171875,
+              481.645751953125,
+              279.91046142578125,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "8. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              312.0,
+              481.645751953125,
+              354.79046630859375,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "9. 2560W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "derived: shell courses: thickness of most of the length"
+        ],
+        "review": "draft"
+      },
+      "delta": 2.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.thickness +2 mm (6 mm -> 8 mm)"
+    },
+    {
+      "path": "shell.courses.1.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4396743774414,
+              483.5696105957031,
+              135.77354431152344,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "1. 2500W x 14 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              472.16571044921875,
+              132.6704559326172,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "1. 2430W x 13 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.1.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.2.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              166.19992065429688,
+              483.5696105957031,
+              213.53350830078125,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "2. 2500W x 12 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.24000549316406,
+              472.16571044921875,
+              210.09170532226562,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "2. 2430W x 11.5Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.2.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.3.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              243.95989990234375,
+              483.5696105957031,
+              291.2934875488281,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "3. 2500W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              237.1199951171875,
+              472.16571044921875,
+              282.40789794921875,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "3. 2430W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.3.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.4.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              321.7198791503906,
+              483.5696105957031,
+              369.0534362792969,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "4. 2500W x 10 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              312.0,
+              472.16571044921875,
+              354.79046630859375,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "4. 2430W x 9 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.4.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.5.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              399.4798583984375,
+              483.5696105957031,
+              444.1883239746094,
+              489.3279724121094
+            ],
+            "cell": null,
+            "raw_text": "5. 2500W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              386.8800048828125,
+              472.16571044921875,
+              429.6553649902344,
+              478.5169982910156
+            ],
+            "cell": null,
+            "raw_text": "5. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.5.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.6.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4399642944336,
+              493.28961181640625,
+              133.14845275878906,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "6. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              481.645751953125,
+              130.1504669189453,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "6. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.6.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.6.thickness",
+      "kind": "modified",
+      "old": {
+        "value": 6.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              88.4399642944336,
+              493.28961181640625,
+              133.14845275878906,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "6. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              87.36000061035156,
+              481.645751953125,
+              130.1504669189453,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "6. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 2.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.6.thickness +2 mm (6 mm -> 8 mm)"
+    },
+    {
+      "path": "shell.courses.7.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              166.19992065429688,
+              493.28961181640625,
+              210.90843200683594,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "7. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.24000549316406,
+              481.645751953125,
+              205.03045654296875,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "7. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.7.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.7.thickness",
+      "kind": "modified",
+      "old": {
+        "value": 6.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              166.19992065429688,
+              493.28961181640625,
+              210.90843200683594,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "7. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              162.24000549316406,
+              481.645751953125,
+              205.03045654296875,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "7. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 2.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.7.thickness +2 mm (6 mm -> 8 mm)"
+    },
+    {
+      "path": "shell.courses.8.length",
+      "kind": "modified",
+      "old": {
+        "value": 2500.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              243.95989990234375,
+              493.28961181640625,
+              288.66839599609375,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "8. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2430.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              237.1199951171875,
+              481.645751953125,
+              279.91046142578125,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "8. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": -70.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.8.length -70 mm (2500 mm -> 2430 mm)"
+    },
+    {
+      "path": "shell.courses.8.thickness",
+      "kind": "modified",
+      "old": {
+        "value": 6.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              243.95989990234375,
+              493.28961181640625,
+              288.66839599609375,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "8. 2500W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              237.1199951171875,
+              481.645751953125,
+              279.91046142578125,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "8. 2430W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 2.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.8.thickness +2 mm (6 mm -> 8 mm)"
+    },
+    {
+      "path": "shell.courses.9.length",
+      "kind": "modified",
+      "old": {
+        "value": 2000.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              321.7198791503906,
+              493.28961181640625,
+              366.4283447265625,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "9. 2000W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 2560.0,
+        "unit": "mm",
+        "confidence": 0.616,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              312.0,
+              481.645751953125,
+              354.79046630859375,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "9. 2560W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "fail: courses add up to the TL-TL"
+        ],
+        "review": "draft"
+      },
+      "delta": 560.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.9.length +560 mm (2000 mm -> 2560 mm)"
+    },
+    {
+      "path": "shell.courses.9.thickness",
+      "kind": "modified",
+      "old": {
+        "value": 6.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              321.7198791503906,
+              493.28961181640625,
+              366.4283447265625,
+              499.0479736328125
+            ],
+            "cell": null,
+            "raw_text": "9. 2000W x 6 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              312.0,
+              481.645751953125,
+              354.79046630859375,
+              487.99700927734375
+            ],
+            "cell": null,
+            "raw_text": "9. 2560W x 8 Thk",
+            "method": "pdf_text",
+            "component": "shell",
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 2.0,
+      "unit": "mm",
+      "disciplines": [
+        "mechanical",
+        "piping",
+        "structural"
+      ],
+      "summary": "shell.courses.9.thickness +2 mm (6 mm -> 8 mm)"
+    },
+    {
+      "path": "nozzles.N1.rating",
+      "kind": "modified",
+      "old": {
+        "value": "CL150",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              301.5627136230469,
+              412.08746337890625,
+              311.4140319824219,
+              417.4879455566406
+            ],
+            "cell": null,
+            "raw_text": "150#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              292.55999755859375,
+              393.1766357421875,
+              302.0985107421875,
+              399.00152587890625
+            ],
+            "cell": null,
+            "raw_text": "300#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N1.rating: CL150 -> CL300"
+    },
+    {
+      "path": "nozzles.N3.rating",
+      "kind": "modified",
+      "old": {
+        "value": "CL150",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              301.5627136230469,
+              412.08746337890625,
+              311.4140319824219,
+              417.4879455566406
+            ],
+            "cell": null,
+            "raw_text": "150#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              292.55999755859375,
+              393.1766357421875,
+              302.0985107421875,
+              399.00152587890625
+            ],
+            "cell": null,
+            "raw_text": "300#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N3.rating: CL150 -> CL300"
+    },
+    {
+      "path": "nozzles.N5.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 250.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              164.16000366210938,
+              403.37664794921875,
+              168.92910766601562,
+              409.2015380859375
+            ],
+            "cell": null,
+            "raw_text": "10",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N5.size_dn first stated in rev2: 250 DN"
+    },
+    {
+      "path": "nozzles.N6.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 250.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              164.16000366210938,
+              403.37664794921875,
+              168.92910766601562,
+              409.2015380859375
+            ],
+            "cell": null,
+            "raw_text": "10",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N6.size_dn first stated in rev2: 250 DN"
+    },
+    {
+      "path": "nozzles.N9.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 250.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              156.47999572753906,
+              435.7281799316406,
+              176.66986083984375,
+              440.8757629394531
+            ],
+            "cell": null,
+            "raw_text": "10x850x310",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N9.size_dn first stated in rev2: 250 DN"
+    },
+    {
+      "path": "nozzles.MW3.service",
+      "kind": "modified",
+      "old": {
+        "value": "Shell Manway",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              117.83995056152344,
+              545.966552734375,
+              141.7290496826172,
+              550.6467895507812
+            ],
+            "cell": null,
+            "raw_text": "Shell Manway",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Shell Manway Roof (Note 30)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              108.21562194824219,
+              534.3682250976562,
+              138.885009765625,
+              550.08154296875
+            ],
+            "cell": null,
+            "raw_text": "Shell Manway Roof (Note 30)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.MW3.service: Shell Manway -> Shell Manway Roof (Note 30)"
+    },
+    {
+      "path": "nozzles.MW4.service",
+      "kind": "modified",
+      "old": {
+        "value": "Shell Manway",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              117.83995056152344,
+              545.966552734375,
+              141.7290496826172,
+              550.6467895507812
+            ],
+            "cell": null,
+            "raw_text": "Shell Manway",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Shell Manway Roof (Note 30)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              108.21562194824219,
+              534.3682250976562,
+              138.885009765625,
+              550.08154296875
+            ],
+            "cell": null,
+            "raw_text": "Shell Manway Roof (Note 30)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.MW4.service: Shell Manway -> Shell Manway Roof (Note 30)"
+    },
+    {
+      "path": "nozzles.N12.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 100.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              165.36000061035156,
+              562.0166625976562,
+              167.70851135253906,
+              567.841552734375
+            ],
+            "cell": null,
+            "raw_text": "4",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N12.size_dn first stated in rev2: 100 DN"
+    },
+    {
+      "path": "nozzles.N13.state",
+      "kind": "modified",
+      "old": {
+        "value": "hold",
+        "unit": null,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              78.95996856689453,
+              470.40740966796875,
+              311.413330078125,
+              476.28790283203125
+            ],
+            "cell": null,
+            "raw_text": "N13 A/B Foam Injection Nozzles 8 (HOLD) Y WNRF 150#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              82.44000244140625,
+              462.65667724609375,
+              302.1083679199219,
+              469.6815185546875
+            ],
+            "cell": null,
+            "raw_text": "N13 Foam Injection Nozzles 6 Y WNRF 150#",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N13.state: hold -> active"
+    },
+    {
+      "path": "nozzles.N13.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": 200.0,
+        "unit": "DN",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              160.91993713378906,
+              470.8874206542969,
+              179.8665313720703,
+              476.28790283203125
+            ],
+            "cell": null,
+            "raw_text": "8 (HOLD)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 150.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              165.36000061035156,
+              463.85662841796875,
+              167.70851135253906,
+              469.6815185546875
+            ],
+            "cell": null,
+            "raw_text": "6",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": -50.0,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N13.size_dn -50 DN (200 DN -> 150 DN)"
+    },
+    {
+      "path": "nozzles.N24.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": 100.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              169.1996307373047,
+              536.4074096679688,
+              171.6624755859375,
+              541.807861328125
+            ],
+            "cell": null,
+            "raw_text": "4",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 50.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              165.36000061035156,
+              525.296630859375,
+              167.70851135253906,
+              531.1215209960938
+            ],
+            "cell": null,
+            "raw_text": "2",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": -50.0,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N24.size_dn -50 DN (100 DN -> 50 DN)"
+    },
+    {
+      "path": "nozzles.N25.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": 100.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev1.pdf",
+            "page": 4,
+            "bbox": [
+              169.1996307373047,
+              536.4074096679688,
+              171.6624755859375,
+              541.807861328125
+            ],
+            "cell": null,
+            "raw_text": "4",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 50.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "HDM_BP-T-710_rev2.pdf",
+            "page": 4,
+            "bbox": [
+              165.36000061035156,
+              525.296630859375,
+              167.70851135253906,
+              531.1215209960938
+            ],
+            "cell": null,
+            "raw_text": "2",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": -50.0,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N25.size_dn -50 DN (100 DN -> 50 DN)"
+    }
+  ],
+  "text_changes": [
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL: BOTTOM, SHELL, FLOATING ROOF, ROOF, ROOF STRUCTURE. Acc. / ESP-4206-1: A2 (ALL)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL: SHELL, ROOF, STAIRS, HANDRAILS AND PLATFORMS: Acc. / ESP-4206-1: 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BOTTOM: Only underside bottom sump. Acc. / ESP-4206-1: 15",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "INTERNAL: BOTTOM, SHELL, FLOATING ROOF, ROOF, ROOF STRUCTURE. Acc. / ESP-4206-1: A2 (ALL)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "EXTERNAL: SHELL, ROOF, STAIRS, HANDRAILS AND PLATFORMS: Acc. / ESP-4206-1: 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "BOTTOM: Only underside bottom sump. Acc. / ESP-4206-1: 15",
+      "similar": "",
+      "similarity": 0.0
+    }
+  ],
+  "notes": [
+    "4 value(s) first stated in rev2: not read in rev1, either left open there or missed by the reading; check before treating them as design changes"
+  ]
+}

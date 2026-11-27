@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev1", "path": "nozzles.B2.outlet", "value": "side", "unit": null, "confidence": 0.521, "method": "derived", "checks": ["derived: below its head on a skirt, reaching past the shell: out through the skirt"], "filled_by": "below its head on a skirt, reaching past the shell: out through the skirt; input: 2500", "clusters": []}

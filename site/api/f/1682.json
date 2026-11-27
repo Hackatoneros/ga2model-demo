@@ -1,0 +1,1 @@
+{"tag": "81V01", "rev": "rev2", "path": "nozzles.N2.location", "value": "shell", "unit": null, "confidence": 0.836, "method": "derived", "checks": ["derived: elevation vs tangent lines"], "filled_by": "elevation vs tangent lines; input: 10375 (ordinate from the drawing reference)", "clusters": []}

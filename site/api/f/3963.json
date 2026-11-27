@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev1", "path": "nozzles.L5.location", "value": "shell", "unit": null, "confidence": 0.894, "method": "derived", "checks": ["derived: elevation vs tangent lines"], "filled_by": "elevation vs tangent lines; input: L3 / L1 / L5: EL.+5215", "clusters": []}

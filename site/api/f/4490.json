@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev2", "path": "nozzles.V1.elevation", "value": 43200.0, "unit": "mm", "confidence": 0.57, "method": "derived", "checks": ["derived: top head nozzle: top T.L. + standout"], "filled_by": "top head nozzle: top T.L. + standout; input: 2000", "clusters": []}

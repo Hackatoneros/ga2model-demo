@@ -1,0 +1,2217 @@
+{
+  "schema_version": "0.1",
+  "tag": {
+    "value": "COMPRESOR-GA1",
+    "unit": null,
+    "confidence": 0.95,
+    "sources": [
+      {
+        "document": "COMPRESOR-GA1-Rev0.pdf",
+        "page": null,
+        "bbox": null,
+        "cell": null,
+        "raw_text": "COMPRESOR-GA1-Rev0.pdf",
+        "method": "derived",
+        "component": null,
+        "region_kind": null,
+        "reference": null,
+        "original_value": null,
+        "original_unit": null,
+        "view_bbox": null,
+        "endpoints": [],
+        "datum": null,
+        "notes": []
+      }
+    ],
+    "checks": [
+      "sources agree: 1"
+    ],
+    "review": "draft"
+  },
+  "revision": "rev0",
+  "equipment_type": {
+    "value": "compressor",
+    "unit": null,
+    "confidence": 0.63,
+    "sources": [
+      {
+        "document": "COMPRESOR-GA1-Rev0.pdf",
+        "page": null,
+        "bbox": null,
+        "cell": null,
+        "raw_text": "name: COMPRESOR-GA1-Rev0, MOTOR, BASE PLATE, BASE FRAME, SKID, GEARBOX, GEAR, SHAFT END",
+        "method": "derived",
+        "component": null,
+        "region_kind": null,
+        "reference": null,
+        "original_value": null,
+        "original_unit": null,
+        "view_bbox": null,
+        "endpoints": [],
+        "datum": null,
+        "notes": []
+      }
+    ],
+    "checks": [
+      "sources agree: 1",
+      "conflict: tank (COMPRESOR-GA1-Rev0.pdf)"
+    ],
+    "review": "draft"
+  },
+  "shell": {
+    "inner_diameter": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "thickness": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "tangent_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "length_kind": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "courses": []
+  },
+  "heads": [],
+  "nozzles": [
+    {
+      "mark": "781",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2602.330078125,
+              1177.6229248046875,
+              3161.31201171875,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "781 PROCESS GAS 1ST STAGE INLET 20\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2602.330078125,
+              1177.6229248046875,
+              3161.31201171875,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "781 PROCESS GAS 1ST STAGE INLET 20\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "GAS 1ST STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1177.6229248046875,
+              2800.66552734375,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "GAS 1ST STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 500.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2951.56005859375,
+              1177.623046875,
+              2972.233154296875,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "20\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              3018.409912109375,
+              1177.6229248046875,
+              3050.115966796875,
+              1196.5093994140625
+            ],
+            "cell": null,
+            "raw_text": "#300",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "y": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": "ASME B16.5",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2804.3681640625,
+              1178.1810302734375,
+              3161.31201171875,
+              1196.3353271484375
+            ],
+            "cell": null,
+            "raw_text": "INLET ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "782",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2601.239990234375,
+              1197.4630126953125,
+              3161.31201171875,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "782 PROCESS GAS 1ST STAGE OUTLET 20\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2601.239990234375,
+              1197.4630126953125,
+              3161.31201171875,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "782 PROCESS GAS 1ST STAGE OUTLET 20\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "GAS 1ST STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1197.4630126953125,
+              2800.66552734375,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "GAS 1ST STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 500.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2951.56005859375,
+              1197.463134765625,
+              2972.233154296875,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "20\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              3018.409912109375,
+              1197.4630126953125,
+              3050.115966796875,
+              1216.3494873046875
+            ],
+            "cell": null,
+            "raw_text": "#300",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 4951.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1072.0499267578125,
+              1839.0234375,
+              1093.2447509765625,
+              1856.3427734375
+            ],
+            "cell": null,
+            "raw_text": "782",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1051.2401123046875,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1072.0499267578125,
+              1839.0234375,
+              1093.2447509765625,
+              1856.3427734375
+            ],
+            "cell": null,
+            "raw_text": "782",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1051.2401123046875,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": "ASME B16.5",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2804.271484375,
+              1198.126708984375,
+              3161.31201171875,
+              1216.142578125
+            ],
+            "cell": null,
+            "raw_text": "OUTLET ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "783",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2601.239990234375,
+              1217.31298828125,
+              3161.31201171875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "783 PROCESS GAS 2ND STAGE MP INLET 16\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2601.239990234375,
+              1217.31298828125,
+              3161.31201171875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "783 PROCESS GAS 2ND STAGE MP INLET 16\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "GAS 2ND STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1217.31298828125,
+              2803.0654296875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "GAS 2ND STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 400.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2952.719970703125,
+              1218.6217041015625,
+              2971.19970703125,
+              1235.7913818359375
+            ],
+            "cell": null,
+            "raw_text": "16\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              3018.409912109375,
+              1217.31298828125,
+              3050.115966796875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "#300",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 4019.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1019.1800537109375,
+              1844.9215087890625,
+              1040.3748779296875,
+              1862.2408447265625
+            ],
+            "cell": null,
+            "raw_text": "783",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                998.3720092773438,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1019.1800537109375,
+              1844.9215087890625,
+              1040.3748779296875,
+              1862.2408447265625
+            ],
+            "cell": null,
+            "raw_text": "783",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                998.3720092773438,
+                1961.406982421875
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": "ASME B16.5",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2807.1025390625,
+              1217.31298828125,
+              3161.31201171875,
+              1236.199462890625
+            ],
+            "cell": null,
+            "raw_text": "MP INLET ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "784",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2600.7001953125,
+              1237.1529541015625,
+              3161.31201171875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "784 PROCESS GAS 2ND STAGE MP OUTLET 14\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2600.7001953125,
+              1237.1529541015625,
+              3161.31201171875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "784 PROCESS GAS 2ND STAGE MP OUTLET 14\" #300 ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "GAS 2ND STAGE",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2695.363037109375,
+              1237.1529541015625,
+              2803.0654296875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "GAS 2ND STAGE",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 350.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2952.10009765625,
+              1237.6480712890625,
+              2971.728515625,
+              1255.885009765625
+            ],
+            "cell": null,
+            "raw_text": "14\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              3018.409912109375,
+              1237.1529541015625,
+              3050.115966796875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "#300",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 3222.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              908.113037109375,
+              1841.887939453125,
+              930.4566650390625,
+              1860.14599609375
+            ],
+            "cell": null,
+            "raw_text": "784",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                953.208984375,
+                1933.9619140625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 484.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              908.113037109375,
+              1841.887939453125,
+              930.4566650390625,
+              1860.14599609375
+            ],
+            "cell": null,
+            "raw_text": "784",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                953.208984375,
+                1933.9619140625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": "ASME B16.5",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "COMPRESOR-GA1-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              2807.1025390625,
+              1237.1529541015625,
+              3161.31201171875,
+              1256.0394287109375
+            ],
+            "cell": null,
+            "raw_text": "MP OUTLET ASME B16.5",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    }
+  ],
+  "support": {
+    "kind": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "height": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "spacing": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "orientation": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "courses": []
+  },
+  "package": {
+    "length": {
+      "value": 8000.0,
+      "unit": "mm",
+      "confidence": 0.82,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            935.4099731445312,
+            2261.301025390625,
+            1061.870361328125,
+            2279.919921875
+          ],
+          "cell": null,
+          "raw_text": "8000 (BASE FRAME)",
+          "method": "pdf_text",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "width": {
+      "value": 4600.0,
+      "unit": "mm",
+      "confidence": 0.82,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            1489.72705078125,
+            1974.892578125,
+            1508.345947265625,
+            2102.501953125
+          ],
+          "cell": null,
+          "raw_text": "4600 (BASE FRAME)",
+          "method": "pdf_text",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "height": {
+      "value": 3500.0,
+      "unit": "mm",
+      "confidence": 0.2,
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "typical compressor",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [],
+      "review": "draft"
+    },
+    "base_height": {
+      "value": 500.0,
+      "unit": "mm",
+      "confidence": 0.2,
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "typical compressor",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [],
+      "review": "draft"
+    },
+    "shaft_height": {
+      "value": 1700.0,
+      "unit": "mm",
+      "confidence": 0.19,
+      "sources": [
+        {
+          "document": "(derived)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "0.4 of the height over the base",
+          "method": "derived",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "derived: 0.4 of the height over the base"
+      ],
+      "review": "draft"
+    },
+    "shaft_offset": {
+      "value": 800.0,
+      "unit": "mm",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            1455.2523193359375,
+            1904.5140380859375,
+            1475.5675048828125,
+            2060.974853515625
+          ],
+          "cell": null,
+          "raw_text": "1500 3100",
+          "method": "vector",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "datum_x": {
+      "value": 0.0,
+      "unit": "mm",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            935.4099731445312,
+            2262.29150390625,
+            963.6699829101562,
+            2279.61083984375
+          ],
+          "cell": null,
+          "raw_text": "connections placed from their callouts: X from the left end of the base (8000)",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "driver_end": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "process_outlet": {
+      "value": "down",
+      "unit": null,
+      "confidence": 0.82,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            973.300048828125,
+            714.4909057617188,
+            1135.2044677734375,
+            731.0056762695312
+          ],
+          "cell": null,
+          "raw_text": "FOUNDATION PENETRATION",
+          "method": "pdf_text",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "foundation_length": {
+      "value": 18000.0,
+      "unit": "mm",
+      "confidence": 0.82,
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            690.0200805664062,
+            2313.790771484375,
+            823.195068359375,
+            2332.67724609375
+          ],
+          "cell": null,
+          "raw_text": "18000 * (FOUNDATION)",
+          "method": "pdf_text",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "machine_axis": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "machine_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "dbse": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "driver_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "design": {
+    "pressure": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "temperature": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "material": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "code": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "corrosion_allowance": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "operating": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "test": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "full": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "findings": [
+    {
+      "path": "equipment_type",
+      "severity": "conflict",
+      "message": "equipment_type: compressor (COMPRESOR-GA1-Rev0.pdf) vs tank (COMPRESOR-GA1-Rev0.pdf)",
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "name: COMPRESOR-GA1-Rev0, MOTOR, BASE PLATE, BASE FRAME, SKID, GEARBOX, GEAR, SHAFT END",
+          "method": "derived",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        },
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            530.369873046875,
+            49.9329948425293,
+            1456.393310546875,
+            76.91358184814453
+          ],
+          "cell": null,
+          "raw_text": "(WITHOUT SEAL GAS MODULE, INSTRUMENTS PANELS , LUBE OIL UNIT & LUBE OIL OVERHEAD TANK)",
+          "method": "pdf_text",
+          "component": "head",
+          "region_kind": "drawing",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        },
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 2,
+          "bbox": [
+            1683.5699462890625,
+            576.9799194335938,
+            1714.44091796875,
+            593.2070922851562
+          ],
+          "cell": null,
+          "raw_text": "TANK",
+          "method": "pdf_text",
+          "component": "head",
+          "region_kind": "drawing",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.base_height",
+      "severity": "warning",
+      "message": "geometry: Driver foundation: driver past the end of the base where the read machine leaves it: block level with it",
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "typical compressor",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.driver_end",
+      "severity": "warning",
+      "message": "geometry: Driver: proportions typical of the machine, not read from the drawing",
+      "sources": []
+    },
+    {
+      "path": "package.shaft_height",
+      "severity": "warning",
+      "message": "geometry: Coupling: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "(derived)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "0.4 of the height over the base",
+          "method": "derived",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.shaft_height",
+      "severity": "warning",
+      "message": "geometry: Gearbox: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "(derived)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "0.4 of the height over the base",
+          "method": "derived",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.shaft_height",
+      "severity": "warning",
+      "message": "geometry: Coupling 2: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "(derived)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "0.4 of the height over the base",
+          "method": "derived",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.datum_x",
+      "severity": "warning",
+      "message": "geometry: Compressor: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "COMPRESOR-GA1-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            935.4099731445312,
+            2262.29150390625,
+            963.6699829101562,
+            2279.61083984375
+          ],
+          "cell": null,
+          "raw_text": "connections placed from their callouts: X from the left end of the base (8000)",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.781.z",
+      "severity": "warning",
+      "message": "geometry: 781: position not read from the drawing: no geometry until it is read or placed",
+      "sources": []
+    },
+    {
+      "path": "nozzles.782.z",
+      "severity": "warning",
+      "message": "geometry: 782: faces down into the foundation where the drawing places it in plan: height not given",
+      "sources": []
+    },
+    {
+      "path": "nozzles.782.z",
+      "severity": "warning",
+      "message": "geometry: 782: flange type unknown: drawn as WN",
+      "sources": []
+    },
+    {
+      "path": "nozzles.783.z",
+      "severity": "warning",
+      "message": "geometry: 783: faces down into the foundation where the drawing places it in plan: height not given",
+      "sources": []
+    },
+    {
+      "path": "nozzles.783.z",
+      "severity": "warning",
+      "message": "geometry: 783: flange type unknown: drawn as WN",
+      "sources": []
+    },
+    {
+      "path": "nozzles.784.z",
+      "severity": "warning",
+      "message": "geometry: 784: faces down into the foundation where the drawing places it in plan: height not given",
+      "sources": []
+    },
+    {
+      "path": "nozzles.784.z",
+      "severity": "warning",
+      "message": "geometry: 784: flange type unknown: drawn as WN",
+      "sources": []
+    }
+  ],
+  "documents": [
+    {
+      "kind": "GA",
+      "name": "COMPRESOR-GA1-Rev0.pdf",
+      "pages": 2
+    }
+  ],
+  "status": "DRAFT"
+}

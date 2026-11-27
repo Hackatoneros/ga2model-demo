@@ -1,0 +1,1 @@
+{"tag": "BU-V-110", "rev": "rev1", "path": "heads.top.depth", "value": 1175.0, "unit": "mm", "confidence": 0.57, "method": "derived", "checks": ["derived: ellipsoidal_2_1: depth = 0.25 x ID"], "filled_by": "ellipsoidal_2_1: depth = 0.25 x ID; input: 2:1 ELLIPSOIDAL D'END", "clusters": []}

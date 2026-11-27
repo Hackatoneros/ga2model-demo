@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev2", "path": "support.courses.2.material", "value": null, "unit": null, "confidence": 0.0, "method": null, "checks": [], "filled_by": null, "clusters": [{"value": "SA-516 Gr.60N", "unit": null, "strength": 0.82, "reason": "kept", "readings": [{"document": "HDM_BF-C-0003.pdf", "page": 6, "origin": "label", "score": 0.82, "raw_text": "SA-516-60N"}]}]}

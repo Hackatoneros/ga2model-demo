@@ -1,0 +1,1 @@
+{"tag": "81V01", "rev": "rev1", "path": "nozzles.H1A.elevation", "value": -900.0, "unit": "mm", "confidence": 0.779, "method": "derived", "checks": ["derived: left head nozzle: its tangent line - standout"], "filled_by": "left head nozzle: its tangent line - standout; input: 900", "clusters": []}

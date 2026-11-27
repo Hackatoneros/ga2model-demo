@@ -1,0 +1,1 @@
+{"tag": "62T02", "rev": "rev1", "path": "heads.top.depth", "value": 1715.7, "unit": "mm", "confidence": 0.779, "method": "derived", "checks": ["derived: dome roof: rise of a sphere of the crown radius over the shell"], "filled_by": "dome roof: rise of a sphere of the crown radius over the shell; input: R30000", "clusters": []}

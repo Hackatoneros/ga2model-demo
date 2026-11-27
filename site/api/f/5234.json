@@ -1,0 +1,1 @@
+{"tag": "BF-C-0008", "rev": "rev1", "path": "heads.top.depth", "value": 275.0, "unit": "mm", "confidence": 0.57, "method": "derived", "checks": ["derived: ellipsoidal_2_1: depth = 0.25 x ID"], "filled_by": "ellipsoidal_2_1: depth = 0.25 x ID; input: ELLIPSOIDAL HEAD 2:1", "clusters": []}

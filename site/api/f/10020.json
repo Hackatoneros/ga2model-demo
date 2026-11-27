@@ -1,0 +1,1 @@
+{"tag": "COMPRESOR-GA2", "rev": "rev0", "path": "package.shaft_height", "value": 2193.0, "unit": "mm", "confidence": 0.741, "method": "derived", "checks": ["derived: lowest terminal point -2043 below the shaft + 150"], "filled_by": "lowest terminal point -2043 below the shaft + 150; input: -2043*", "clusters": []}

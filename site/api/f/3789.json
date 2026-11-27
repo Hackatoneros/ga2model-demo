@@ -1,0 +1,1 @@
+{"tag": "BF-C-0003", "rev": "rev1", "path": "shell.courses.2.material", "value": "SA-516 Gr.60N", "unit": null, "confidence": 0.635, "method": "derived", "checks": ["derived: course material not stated: shell material"], "filled_by": "course material not stated: shell material; input: EL.+ 28132 CUERPO SA-516 Gr.60N SHELL", "clusters": []}

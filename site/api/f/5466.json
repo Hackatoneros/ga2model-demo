@@ -1,0 +1,1 @@
+{"tag": "BF-C-0008", "rev": "rev2", "path": "shell.courses.1.material", "value": "SA-516 Gr.60N", "unit": null, "confidence": 0.779, "method": "derived", "checks": ["derived: course material not stated: shell material"], "filled_by": "course material not stated: shell material; input: SHELL: SA-516 Gr.60N + Clad 304L", "clusters": []}

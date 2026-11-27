@@ -1,0 +1,5244 @@
+{
+  "schema_version": "0.1",
+  "tag": {
+    "value": "BOMBA-GA2",
+    "unit": null,
+    "confidence": 0.95,
+    "sources": [
+      {
+        "document": "BOMBA-GA2-Rev0.pdf",
+        "page": null,
+        "bbox": null,
+        "cell": null,
+        "raw_text": "BOMBA-GA2-Rev0.pdf",
+        "method": "derived",
+        "component": null,
+        "region_kind": null,
+        "reference": null,
+        "original_value": null,
+        "original_unit": null,
+        "view_bbox": null,
+        "endpoints": [],
+        "datum": null,
+        "notes": []
+      }
+    ],
+    "checks": [
+      "sources agree: 1"
+    ],
+    "review": "draft"
+  },
+  "revision": "rev0",
+  "equipment_type": {
+    "value": "pump",
+    "unit": null,
+    "confidence": 0.9,
+    "sources": [
+      {
+        "document": "BOMBA-GA2-Rev0.pdf",
+        "page": null,
+        "bbox": null,
+        "cell": null,
+        "raw_text": "name: BOMBA-GA2-Rev0, MOTOR, COUPLING, BASEPLATE, SKID, DRIVER, SUCTION, DISCHARGE",
+        "method": "derived",
+        "component": null,
+        "region_kind": null,
+        "reference": null,
+        "original_value": null,
+        "original_unit": null,
+        "view_bbox": null,
+        "endpoints": [],
+        "datum": null,
+        "notes": []
+      }
+    ],
+    "checks": [
+      "sources agree: 1"
+    ],
+    "review": "draft"
+  },
+  "shell": {
+    "inner_diameter": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "thickness": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "tangent_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "length_kind": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "courses": []
+  },
+  "heads": [],
+  "nozzles": [
+    {
+      "mark": "D1",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              58.516571044921875,
+              1535.6422119140625,
+              65.8966064453125
+            ],
+            "cell": null,
+            "raw_text": "D1 3/4'' FLANGED 300#SWRF CASE DRAIN WITH VALVE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              58.516571044921875,
+              1535.6422119140625,
+              65.8966064453125
+            ],
+            "cell": null,
+            "raw_text": "D1 3/4'' FLANGED 300#SWRF CASE DRAIN WITH VALVE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "CASE DRAIN WITH VALVE SHIPPING",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1385.820068359375,
+              59.056610107421875,
+              1535.6422119140625,
+              65.8966064453125
+            ],
+            "cell": null,
+            "raw_text": "CASE DRAIN WITH VALVE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 20.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              58.516571044921875,
+              1255.86328125,
+              65.3565673828125
+            ],
+            "cell": null,
+            "raw_text": "3/4''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1324.080078125,
+              59.056610107421875,
+              1358.4237060546875,
+              65.8966064453125
+            ],
+            "cell": null,
+            "raw_text": "300#SWRF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "y": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "FLANGED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1276.3800048828125,
+              59.056610107421875,
+              1305.49755859375,
+              65.8966064453125
+            ],
+            "cell": null,
+            "raw_text": "FLANGED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "D2",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              70.21664428710938,
+              1466.7022705078125,
+              77.5966796875
+            ],
+            "cell": null,
+            "raw_text": "D2 1/2'' THREADED NPT BEARING BRACKET DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              70.21664428710938,
+              1466.7022705078125,
+              77.5966796875
+            ],
+            "cell": null,
+            "raw_text": "D2 1/2'' THREADED NPT BEARING BRACKET DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "BEARING BRACKET DRAIN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1385.0999755859375,
+              70.75668334960938,
+              1466.7022705078125,
+              77.5966796875
+            ],
+            "cell": null,
+            "raw_text": "BEARING BRACKET DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 15.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              70.21664428710938,
+              1255.86328125,
+              77.056640625
+            ],
+            "cell": null,
+            "raw_text": "1/2''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 2024.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              570.239990234375,
+              1046.1767578125,
+              578.6546020507812,
+              1053.0167236328125
+            ],
+            "cell": null,
+            "raw_text": "D2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                569.8800048828125,
+                878.5800170898438
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "drawn in one view only: taken on the shaft line across it",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": -140.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              570.239990234375,
+              1046.1767578125,
+              578.6546020507812,
+              1053.0167236328125
+            ],
+            "cell": null,
+            "raw_text": "D2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                569.8800048828125,
+                878.5800170898438
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              70.75668334960938,
+              1308.19775390625,
+              77.5966796875
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "D3",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              82.45663452148438,
+              1454.8223876953125,
+              89.296630859375
+            ],
+            "cell": null,
+            "raw_text": "D3 2\" THREADED NPT BASEPLATE DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              82.45663452148438,
+              1454.8223876953125,
+              89.296630859375
+            ],
+            "cell": null,
+            "raw_text": "D3 2\" THREADED NPT BASEPLATE DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "BASEPLATE DRAIN",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1396.97998046875,
+              82.45663452148438,
+              1454.8223876953125,
+              89.296630859375
+            ],
+            "cell": null,
+            "raw_text": "BASEPLATE DRAIN",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 50.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1245.9599609375,
+              82.45663452148438,
+              1252.4827880859375,
+              89.296630859375
+            ],
+            "cell": null,
+            "raw_text": "2\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 2729.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              752.5800170898438,
+              970.7566528320312,
+              1105.694580078125,
+              1045.2767333984375
+            ],
+            "cell": null,
+            "raw_text": "D3 D3",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1086.8399658203125,
+                995.9400024414062
+              ],
+              [
+                729.7200317382812,
+                988.5599975585938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 17.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              752.5800170898438,
+              970.7566528320312,
+              1105.694580078125,
+              1045.2767333984375
+            ],
+            "cell": null,
+            "raw_text": "D3 D3",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1086.8399658203125,
+                995.9400024414062
+              ],
+              [
+                729.7200317382812,
+                988.5599975585938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": -641.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              752.5800170898438,
+              970.7566528320312,
+              1105.694580078125,
+              1045.2767333984375
+            ],
+            "cell": null,
+            "raw_text": "D3 D3",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1086.8399658203125,
+                995.9400024414062
+              ],
+              [
+                729.7200317382812,
+                988.5599975585938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              82.45663452148438,
+              1308.19775390625,
+              89.296630859375
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "L1",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              93.61666870117188,
+              1541.2974853515625,
+              100.9967041015625
+            ],
+            "cell": null,
+            "raw_text": "L1 3/4'' THREADED NPT BEARING BRACKET VENT/FILL CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              93.61666870117188,
+              1541.2974853515625,
+              100.9967041015625
+            ],
+            "cell": null,
+            "raw_text": "L1 3/4'' THREADED NPT BEARING BRACKET VENT/FILL CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "BEARING BRACKET VENT/FILL CONNECTED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1378.97998046875,
+              93.61666870117188,
+              1541.2974853515625,
+              100.9967041015625
+            ],
+            "cell": null,
+            "raw_text": "BEARING BRACKET VENT/FILL CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 20.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              93.61666870117188,
+              1255.86328125,
+              100.4566650390625
+            ],
+            "cell": null,
+            "raw_text": "3/4''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 1935.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              494.4599914550781,
+              72.37667846679688,
+              501.6146545410156,
+              79.2166748046875
+            ],
+            "cell": null,
+            "raw_text": "L1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                549.719970703125,
+                247.49996948242188
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 8.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              494.4599914550781,
+              72.37667846679688,
+              501.6146545410156,
+              79.2166748046875
+            ],
+            "cell": null,
+            "raw_text": "L1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                549.719970703125,
+                247.49996948242188
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "drawn in one view only: taken on the shaft line across it",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              94.15670776367188,
+              1308.19775390625,
+              100.9967041015625
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "L2",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              105.31661987304688,
+              1541.2974853515625,
+              112.6966552734375
+            ],
+            "cell": null,
+            "raw_text": "L2 1/4'' THREADED NPT CONSTANT LEVEL OILER CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              105.31661987304688,
+              1541.2974853515625,
+              112.6966552734375
+            ],
+            "cell": null,
+            "raw_text": "L2 1/4'' THREADED NPT CONSTANT LEVEL OILER CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "CONSTANT LEVEL OILER CONNECTED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1387.6199951171875,
+              105.85665893554688,
+              1541.2974853515625,
+              112.6966552734375
+            ],
+            "cell": null,
+            "raw_text": "CONSTANT LEVEL OILER CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 8.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              105.31661987304688,
+              1255.86328125,
+              112.1566162109375
+            ],
+            "cell": null,
+            "raw_text": "1/4''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 1926.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              515.8800048828125,
+              70.57662963867188,
+              523.0346069335938,
+              77.4166259765625
+            ],
+            "cell": null,
+            "raw_text": "L2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                547.739990234375,
+                202.68003845214844
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 206.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              515.8800048828125,
+              70.57662963867188,
+              523.0346069335938,
+              77.4166259765625
+            ],
+            "cell": null,
+            "raw_text": "L2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                547.739990234375,
+                202.68003845214844
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "drawn in one view only: taken on the shaft line across it",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              105.85665893554688,
+              1308.19775390625,
+              112.6966552734375
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "L3",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              117.55661010742188,
+              1541.2974853515625,
+              124.3966064453125
+            ],
+            "cell": null,
+            "raw_text": "L3 1'' THREADED NPT OIL SIGHT CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.8800048828125,
+              117.55661010742188,
+              1541.2974853515625,
+              124.3966064453125
+            ],
+            "cell": null,
+            "raw_text": "L3 1'' THREADED NPT OIL SIGHT CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "OIL SIGHT CONNECTED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1409.5799560546875,
+              117.55661010742188,
+              1541.2974853515625,
+              124.3966064453125
+            ],
+            "cell": null,
+            "raw_text": "OIL SIGHT CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 25.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1245.780029296875,
+              117.55661010742188,
+              1252.62646484375,
+              124.3966064453125
+            ],
+            "cell": null,
+            "raw_text": "1''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 1985.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              541.97998046875,
+              69.49667358398438,
+              549.3146362304688,
+              76.336669921875
+            ],
+            "cell": null,
+            "raw_text": "L3",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                561.0599975585938,
+                219.23997497558594
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 133.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              541.97998046875,
+              69.49667358398438,
+              549.3146362304688,
+              76.336669921875
+            ],
+            "cell": null,
+            "raw_text": "L3",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                561.0599975585938,
+                219.23997497558594
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "drawn in one view only: taken on the shaft line across it",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8631591796875,
+              117.55661010742188,
+              1308.200927734375,
+              124.3966064453125
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "N1",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              35.656707763671875,
+              1535.64208984375,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "N1 10'' FLANGED 300#RF PUMP SUCTION SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              35.656707763671875,
+              1535.64208984375,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "N1 10'' FLANGED 300#RF PUMP SUCTION SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "PUMP SUCTION SHIPPING",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1401.659912109375,
+              35.656707763671875,
+              1535.64208984375,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "PUMP SUCTION SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 250.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1243.97998046875,
+              35.656707763671875,
+              1254.426513671875,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "10''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1329.1234130859375,
+              35.656707763671875,
+              1353.3868408203125,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "300#RF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 2603.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              747.3599853515625,
+              325.0966491699219,
+              940.6346435546875,
+              906.6766357421875
+            ],
+            "cell": null,
+            "raw_text": "N1 N1 N1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                701.2799682617188,
+                796.5
+              ],
+              [
+                1034.6400146484375,
+                861.8400268554688
+              ],
+              [
+                701.280029296875,
+                299.70001220703125
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              747.3599853515625,
+              325.0966491699219,
+              940.6346435546875,
+              906.6766357421875
+            ],
+            "cell": null,
+            "raw_text": "N1 N1 N1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                701.2799682617188,
+                796.5
+              ],
+              [
+                1034.6400146484375,
+                861.8400268554688
+              ],
+              [
+                701.280029296875,
+                299.70001220703125
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              747.3599853515625,
+              325.0966491699219,
+              940.6346435546875,
+              906.6766357421875
+            ],
+            "cell": null,
+            "raw_text": "N1 N1 N1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                701.2799682617188,
+                796.5
+              ],
+              [
+                1034.6400146484375,
+                861.8400268554688
+              ],
+              [
+                701.280029296875,
+                299.70001220703125
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "FLANGED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1276.38330078125,
+              35.656707763671875,
+              1305.5008544921875,
+              42.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "FLANGED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "N2",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              47.356658935546875,
+              1535.64208984375,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "N2 8'' FLANGED 300#RF PUMP DISCHARGE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.3399658203125,
+              47.356658935546875,
+              1535.64208984375,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "N2 8'' FLANGED 300#RF PUMP DISCHARGE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "PUMP DISCHARGE SHIPPING",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1397.699951171875,
+              47.356658935546875,
+              1535.64208984375,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "PUMP DISCHARGE SHIPPING",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 200.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1245.7799072265625,
+              47.356658935546875,
+              1252.6263427734375,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "8''",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1329.1231689453125,
+              47.356658935546875,
+              1353.38671875,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "300#RF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 2305.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              589.3200073242188,
+              197.11666870117188,
+              1015.154541015625,
+              752.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "N2 N2 N2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1039.679931640625,
+                727.0199584960938
+              ],
+              [
+                674.8200073242188,
+                236.34002685546875
+              ],
+              [
+                608.2200317382812,
+                718.0199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              589.3200073242188,
+              197.11666870117188,
+              1015.154541015625,
+              752.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "N2 N2 N2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1039.679931640625,
+                727.0199584960938
+              ],
+              [
+                674.8200073242188,
+                236.34002685546875
+              ],
+              [
+                608.2200317382812,
+                718.0199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 548.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              589.3200073242188,
+              197.11666870117188,
+              1015.154541015625,
+              752.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "N2 N2 N2",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                1039.679931640625,
+                727.0199584960938
+              ],
+              [
+                674.8200073242188,
+                236.34002685546875
+              ],
+              [
+                608.2200317382812,
+                718.0199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "FLANGED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1276.383056640625,
+              47.356658935546875,
+              1305.5006103515625,
+              54.1966552734375
+            ],
+            "cell": null,
+            "raw_text": "FLANGED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "P1",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              163.63668823242188,
+              1462.5621337890625,
+              182.1766357421875
+            ],
+            "cell": null,
+            "raw_text": "P1 25mm (WITH FLAT SURFACE DIMPLE ) - VIBRATION PROVISION",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              163.63668823242188,
+              1462.5621337890625,
+              182.1766357421875
+            ],
+            "cell": null,
+            "raw_text": "P1 25mm (WITH FLAT SURFACE DIMPLE ) - VIBRATION PROVISION",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "VIBRATION PROVISION",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1389.239990234375,
+              170.11666870117188,
+              1462.5621337890625,
+              176.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "VIBRATION PROVISION",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 25.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1239.659912109375,
+              170.11666870117188,
+              1258.7254638671875,
+              176.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "25mm",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 1869.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              456.1199951171875,
+              73.99667358398438,
+              525.3746337890625,
+              794.1766357421875
+            ],
+            "cell": null,
+            "raw_text": "P1 P1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                533.1600341796875,
+                246.0600128173828
+              ],
+              [
+                536.219970703125,
+                846.9000244140625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 14.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              456.1199951171875,
+              73.99667358398438,
+              525.3746337890625,
+              794.1766357421875
+            ],
+            "cell": null,
+            "raw_text": "P1 P1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                533.1600341796875,
+                246.0600128173828
+              ],
+              [
+                536.219970703125,
+                846.9000244140625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 0.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              456.1199951171875,
+              73.99667358398438,
+              525.3746337890625,
+              794.1766357421875
+            ],
+            "cell": null,
+            "raw_text": "P1 P1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                533.1600341796875,
+                246.0600128173828
+              ],
+              [
+                536.219970703125,
+                846.9000244140625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "S1",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              128.71664428710938,
+              1541.2972412109375,
+              136.0966796875
+            ],
+            "cell": null,
+            "raw_text": "S1 1/2\" FLANGED 300#SWRF API PLAN 11 WITH ORIFICE CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              128.71664428710938,
+              1541.2972412109375,
+              136.0966796875
+            ],
+            "cell": null,
+            "raw_text": "S1 1/2\" FLANGED 300#SWRF API PLAN 11 WITH ORIFICE CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "API PLAN 11 WITH ORIFICE CONNECTED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1382.7601318359375,
+              129.25668334960938,
+              1541.2972412109375,
+              136.0966796875
+            ],
+            "cell": null,
+            "raw_text": "API PLAN 11 WITH ORIFICE CONNECTED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 15.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              128.71664428710938,
+              1255.722900390625,
+              135.556640625
+            ],
+            "cell": null,
+            "raw_text": "1/2\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": "CL300",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1324.080078125,
+              129.25668334960938,
+              1358.4237060546875,
+              136.0966796875
+            ],
+            "cell": null,
+            "raw_text": "300#SWRF",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": 2089.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              576.719970703125,
+              75.79672241210938,
+              1212.4345703125,
+              770.4166259765625
+            ],
+            "cell": null,
+            "raw_text": "S1 S1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                584.6400146484375,
+                143.45994567871094
+              ],
+              [
+                1183.679931640625,
+                749.5199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "y": {
+        "value": 456.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              576.719970703125,
+              75.79672241210938,
+              1212.4345703125,
+              770.4166259765625
+            ],
+            "cell": null,
+            "raw_text": "S1 S1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                584.6400146484375,
+                143.45994567871094
+              ],
+              [
+                1183.679931640625,
+                749.5199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "z": {
+        "value": 429.0,
+        "unit": "mm",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              576.719970703125,
+              75.79672241210938,
+              1212.4345703125,
+              770.4166259765625
+            ],
+            "cell": null,
+            "raw_text": "S1 S1",
+            "method": "vector",
+            "component": null,
+            "region_kind": "callout",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [
+              [
+                584.6400146484375,
+                143.45994567871094
+              ],
+              [
+                1183.679931640625,
+                749.5199584960938
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "FLANGED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1276.3800048828125,
+              129.25668334960938,
+              1305.49755859375,
+              136.0966796875
+            ],
+            "cell": null,
+            "raw_text": "FLANGED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "S2",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              140.23666381835938,
+              1455.939697265625,
+              147.796630859375
+            ],
+            "cell": null,
+            "raw_text": "S2 3/8\" THREADED NPT PLAN 61 (QUENCH)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              140.23666381835938,
+              1455.939697265625,
+              147.796630859375
+            ],
+            "cell": null,
+            "raw_text": "S2 3/8\" THREADED NPT PLAN 61 (QUENCH)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "PLAN 61 (QUENCH)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1395.9000244140625,
+              140.23666381835938,
+              1455.939697265625,
+              147.07666015625
+            ],
+            "cell": null,
+            "raw_text": "PLAN 61 (QUENCH)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 10.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              140.41659545898438,
+              1255.722900390625,
+              147.256591796875
+            ],
+            "cell": null,
+            "raw_text": "3/8\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "y": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              140.95663452148438,
+              1308.19775390625,
+              147.796630859375
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    },
+    {
+      "mark": "S3",
+      "kind": {
+        "value": "nozzle",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              151.93673706054688,
+              1452.6995849609375,
+              159.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "S3 3/8\" THREADED NPT PLAN 61 (DRAIN)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "state": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1217.699951171875,
+              151.93673706054688,
+              1452.6995849609375,
+              159.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "S3 3/8\" THREADED NPT PLAN 61 (DRAIN)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "service": {
+        "value": "PLAN 61 (DRAIN)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1399.1400146484375,
+              151.93673706054688,
+              1452.6995849609375,
+              158.7767333984375
+            ],
+            "cell": null,
+            "raw_text": "PLAN 61 (DRAIN)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "size_dn": {
+        "value": 10.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1242.719970703125,
+              152.11666870117188,
+              1255.722900390625,
+              158.9566650390625
+            ],
+            "cell": null,
+            "raw_text": "3/8\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "rating": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "facing": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "location": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "elevation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "orientation": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "projection": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "offset": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "x": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "y": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "z": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "outlet": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "flange_type": {
+        "value": "THREADED",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "BOMBA-GA2-Rev0.pdf",
+            "page": 1,
+            "bbox": [
+              1273.8599853515625,
+              152.65670776367188,
+              1308.19775390625,
+              159.4967041015625
+            ],
+            "cell": null,
+            "raw_text": "THREADED",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "schedule": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "wall_thickness": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "standard": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "cover": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      }
+    }
+  ],
+  "support": {
+    "kind": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "height": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "spacing": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "orientation": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "courses": []
+  },
+  "package": {
+    "length": {
+      "value": 2755.0,
+      "unit": "mm",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            410.760009765625,
+            458.4766540527344,
+            435.5547180175781,
+            465.316650390625
+          ],
+          "cell": null,
+          "raw_text": "2755.00",
+          "method": "vector",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "width": {
+      "value": 1320.0,
+      "unit": "mm",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            31.139999389648438,
+            246.43667602539062,
+            55.93464660644531,
+            253.27667236328125
+          ],
+          "cell": null,
+          "raw_text": "1320.00",
+          "method": "vector",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "height": {
+      "value": 1500.0,
+      "unit": "mm",
+      "confidence": 0.2,
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "typical pump",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [],
+      "review": "draft"
+    },
+    "base_height": {
+      "value": 300.0,
+      "unit": "mm",
+      "confidence": 0.2,
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "typical pump",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [],
+      "review": "draft"
+    },
+    "shaft_height": {
+      "value": 791.0,
+      "unit": "mm",
+      "confidence": 0.57,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            752.5800170898438,
+            970.7566528320312,
+            1105.694580078125,
+            1045.2767333984375
+          ],
+          "cell": null,
+          "raw_text": "lowest terminal point -641 below the shaft + 150; input: D3 D3",
+          "method": "derived",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [
+            [
+              1086.8399658203125,
+              995.9400024414062
+            ],
+            [
+              729.7200317382812,
+              988.5599975585938
+            ]
+          ],
+          "datum": null,
+          "notes": []
+        },
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            752.5800170898438,
+            970.7566528320312,
+            1105.694580078125,
+            1045.2767333984375
+          ],
+          "cell": null,
+          "raw_text": "D3 D3",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [
+            [
+              1086.8399658203125,
+              995.9400024414062
+            ],
+            [
+              729.7200317382812,
+              988.5599975585938
+            ]
+          ],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "derived: lowest terminal point -641 below the shaft + 150"
+      ],
+      "review": "draft"
+    },
+    "shaft_offset": {
+      "value": 0.0,
+      "unit": "mm",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            69.12000274658203,
+            171.55661010742188,
+            90.1346206665039,
+            328.15667724609375
+          ],
+          "cell": null,
+          "raw_text": "660.00 660.00",
+          "method": "vector",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "datum_x": {
+      "value": 0.0,
+      "unit": "mm",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            410.760009765625,
+            458.4766540527344,
+            435.5547180175781,
+            465.316650390625
+          ],
+          "cell": null,
+          "raw_text": "connections placed from their callouts: X from the left end of the base (2755.00)",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "driver_end": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "process_outlet": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "foundation_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "machine_axis": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "machine_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "dbse": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "driver_length": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "design": {
+    "pressure": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "temperature": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "material": {
+      "value": "SS 316",
+      "unit": null,
+      "confidence": 0.82,
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            1017.5399780273438,
+            160.3850555419922,
+            1113.4844970703125,
+            166.32505798339844
+          ],
+          "cell": null,
+          "raw_text": "MATERIAL: SS 316",
+          "method": "pdf_text",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ],
+      "checks": [
+        "sources agree: 1"
+      ],
+      "review": "draft"
+    },
+    "code": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "corrosion_allowance": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "operating": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "test": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    },
+    "full": {
+      "value": null,
+      "unit": null,
+      "confidence": 0.0,
+      "sources": [],
+      "checks": [],
+      "review": "draft"
+    }
+  },
+  "findings": [
+    {
+      "path": "package.driver_end",
+      "severity": "warning",
+      "message": "geometry: Driver: proportions typical of the machine, not read from the drawing",
+      "sources": []
+    },
+    {
+      "path": "package.shaft_height",
+      "severity": "warning",
+      "message": "geometry: Coupling: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            752.5800170898438,
+            970.7566528320312,
+            1105.694580078125,
+            1045.2767333984375
+          ],
+          "cell": null,
+          "raw_text": "lowest terminal point -641 below the shaft + 150; input: D3 D3",
+          "method": "derived",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [
+            [
+              1086.8399658203125,
+              995.9400024414062
+            ],
+            [
+              729.7200317382812,
+              988.5599975585938
+            ]
+          ],
+          "datum": null,
+          "notes": []
+        },
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            752.5800170898438,
+            970.7566528320312,
+            1105.694580078125,
+            1045.2767333984375
+          ],
+          "cell": null,
+          "raw_text": "D3 D3",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [
+            [
+              1086.8399658203125,
+              995.9400024414062
+            ],
+            [
+              729.7200317382812,
+              988.5599975585938
+            ]
+          ],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "package.datum_x",
+      "severity": "warning",
+      "message": "geometry: Pump: proportions typical of the machine, not read from the drawing",
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            410.760009765625,
+            458.4766540527344,
+            435.5547180175781,
+            465.316650390625
+          ],
+          "cell": null,
+          "raw_text": "connections placed from their callouts: X from the left end of the base (2755.00)",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.D1.z",
+      "severity": "warning",
+      "message": "geometry: D1: position not read from the drawing: no geometry until it is read or placed",
+      "sources": []
+    },
+    {
+      "path": "nozzles.D2.z",
+      "severity": "warning",
+      "message": "geometry: D2: position not read from the drawing: no geometry until it is read or placed",
+      "sources": [
+        {
+          "document": "BOMBA-GA2-Rev0.pdf",
+          "page": 1,
+          "bbox": [
+            570.239990234375,
+            1046.1767578125,
+            578.6546020507812,
+            1053.0167236328125
+          ],
+          "cell": null,
+          "raw_text": "D2",
+          "method": "vector",
+          "component": null,
+          "region_kind": "callout",
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [
+            [
+              569.8800048828125,
+              878.5800170898438
+            ]
+          ],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.D3.cover",
+      "severity": "warning",
+      "message": "geometry: D3: faces out of the package from where the terminal point table puts it",
+      "sources": []
+    },
+    {
+      "path": "nozzles.D3.cover",
+      "severity": "warning",
+      "message": "geometry: D3: rating unknown: drawn as class 150",
+      "sources": []
+    },
+    {
+      "path": "nozzles.L1.z",
+      "severity": "warning",
+      "message": "geometry: L1: position not read from the drawing: no geometry until it is read or placed",
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "drawn in one view only: taken on the shaft line across it",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.L2.z",
+      "severity": "warning",
+      "message": "geometry: L2: position not read from the drawing: no geometry until it is read or placed",
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "drawn in one view only: taken on the shaft line across it",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.L3.z",
+      "severity": "warning",
+      "message": "geometry: L3: position not read from the drawing: no geometry until it is read or placed",
+      "sources": [
+        {
+          "document": "(default)",
+          "page": null,
+          "bbox": null,
+          "cell": null,
+          "raw_text": "drawn in one view only: taken on the shaft line across it",
+          "method": "default",
+          "component": null,
+          "region_kind": null,
+          "reference": null,
+          "original_value": null,
+          "original_unit": null,
+          "view_bbox": null,
+          "endpoints": [],
+          "datum": null,
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "nozzles.N1.cover",
+      "severity": "warning",
+      "message": "geometry: N1: faces out of the package from where the terminal point table puts it",
+      "sources": []
+    },
+    {
+      "path": "nozzles.N2.cover",
+      "severity": "warning",
+      "message": "geometry: N2: faces out of the package from where the terminal point table puts it",
+      "sources": []
+    },
+    {
+      "path": "nozzles.P1.cover",
+      "severity": "warning",
+      "message": "geometry: P1: faces out of the package from where the terminal point table puts it",
+      "sources": []
+    },
+    {
+      "path": "nozzles.P1.cover",
+      "severity": "warning",
+      "message": "geometry: P1: flange type unknown: drawn as WN",
+      "sources": []
+    },
+    {
+      "path": "nozzles.P1.cover",
+      "severity": "warning",
+      "message": "geometry: P1: rating unknown: drawn as class 150",
+      "sources": []
+    },
+    {
+      "path": "nozzles.P1.cover",
+      "severity": "warning",
+      "message": "geometry: P1: face read inside the body: shown standing off its surface, the read value kept",
+      "sources": []
+    },
+    {
+      "path": "nozzles.S1.cover",
+      "severity": "warning",
+      "message": "geometry: S1: faces out of the package from where the terminal point table puts it",
+      "sources": []
+    },
+    {
+      "path": "nozzles.S1.cover",
+      "severity": "warning",
+      "message": "geometry: S1: pipe from the base up to the terminal point: route not read",
+      "sources": []
+    },
+    {
+      "path": "nozzles.S2.z",
+      "severity": "warning",
+      "message": "geometry: S2: position not read from the drawing: no geometry until it is read or placed",
+      "sources": []
+    },
+    {
+      "path": "nozzles.S3.z",
+      "severity": "warning",
+      "message": "geometry: S3: position not read from the drawing: no geometry until it is read or placed",
+      "sources": []
+    }
+  ],
+  "documents": [
+    {
+      "kind": "GA",
+      "name": "BOMBA-GA2-Rev0.pdf",
+      "pages": 1
+    }
+  ],
+  "status": "DRAFT"
+}

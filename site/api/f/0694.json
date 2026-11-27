@@ -1,0 +1,1 @@
+{"tag": "80V01", "rev": "rev1", "path": "heads.bottom.depth", "value": 475.0, "unit": "mm", "confidence": 0.57, "method": "derived", "checks": ["derived: ellipsoidal_2_1: depth = 0.25 x ID"], "filled_by": "ellipsoidal_2_1: depth = 0.25 x ID; input: Ellipsoidal head 2:1 -", "clusters": []}

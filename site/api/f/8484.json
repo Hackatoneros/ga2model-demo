@@ -1,0 +1,1 @@
+{"tag": "BW-C-0001", "rev": "rev1", "path": "nozzles.B1.location", "value": "top_head", "unit": null, "confidence": 0.57, "method": "derived", "checks": ["derived: elevation vs tangent lines"], "filled_by": "elevation vs tangent lines; input: B1 / V1: EL. + 30700", "clusters": []}

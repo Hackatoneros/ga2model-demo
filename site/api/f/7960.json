@@ -1,0 +1,1 @@
+{"tag": "BU-V-110", "rev": "rev1", "path": "shell.thickness", "value": 21.0, "unit": "mm", "confidence": 0.836, "method": "derived", "checks": ["derived: shell courses: thickness of most of the length"], "filled_by": "shell courses: thickness of most of the length; input: 26 THK x CRIC. 14847 x 3000 LG.", "clusters": []}

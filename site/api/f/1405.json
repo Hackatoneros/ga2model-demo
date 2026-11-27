@@ -1,0 +1,1304 @@
+{
+  "tag": "81V01",
+  "from_revision": "rev1",
+  "to_revision": "rev2",
+  "changes": [
+    {
+      "path": "support.spacing",
+      "kind": "modified",
+      "old": {
+        "value": 6925.0,
+        "unit": "mm",
+        "confidence": 0.48,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1269.5999755859375,
+              1301.6495361328125,
+              1300.3128662109375,
+              1315.4495849609375
+            ],
+            "cell": null,
+            "raw_text": "6925",
+            "method": "vector",
+            "component": "saddles",
+            "region_kind": "drawing",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              1004.52001953125,
+              1136.28955078125,
+              1559.7528076171875,
+              1315.4495849609375
+            ],
+            "endpoints": [
+              [
+                1605.0,
+                1315.3599853515625
+              ],
+              [
+                964.9199829101562,
+                1315.3599853515625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1009.87109375,
+              738.6397705078125,
+              1023.6895141601562,
+              769.5056762695312
+            ],
+            "cell": null,
+            "raw_text": "saddle spacing: 9363 (ordinate from the drawing reference) minus 2438 (ordinate from the drawing reference)",
+            "method": "derived",
+            "component": "saddles",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 11800.0 mm (GAD_81V01_rev1.pdf)"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 7000.0,
+        "unit": "mm",
+        "confidence": 0.48,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1273.0799560546875,
+              1301.6495361328125,
+              1303.912841796875,
+              1315.4495849609375
+            ],
+            "cell": null,
+            "raw_text": "7000",
+            "method": "vector",
+            "component": "saddles",
+            "region_kind": "drawing",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              1001.0399780273438,
+              1136.28955078125,
+              1563.23291015625,
+              1315.4495849609375
+            ],
+            "endpoints": [
+              [
+                1608.5999755859375,
+                1315.3599853515625
+              ],
+              [
+                961.3200073242188,
+                1315.3599853515625
+              ]
+            ],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1006.2711181640625,
+              738.6397705078125,
+              1020.0895385742188,
+              769.5056762695312
+            ],
+            "cell": null,
+            "raw_text": "saddle spacing: 9400 (ordinate from the drawing reference) minus 2400 (ordinate from the drawing reference)",
+            "method": "derived",
+            "component": "saddles",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 11800.0 mm (GAD_81V01_rev2.pdf)"
+        ],
+        "review": "draft"
+      },
+      "delta": 75.0,
+      "unit": "mm",
+      "disciplines": [
+        "civil",
+        "structural"
+      ],
+      "summary": "support.spacing +75 mm (6925 mm -> 7000 mm)"
+    },
+    {
+      "path": "nozzles.K1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 3138.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1065.671142578125,
+              189.5197296142578,
+              1079.4896240234375,
+              220.38568115234375
+            ],
+            "cell": null,
+            "raw_text": "3138 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 3138.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 3150.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1066.87109375,
+              189.5197296142578,
+              1080.6895751953125,
+              220.38568115234375
+            ],
+            "cell": null,
+            "raw_text": "3150 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 3150.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K1.elevation +12 mm (3138 mm -> 3150 mm)"
+    },
+    {
+      "path": "nozzles.K2.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 3988.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1156.2711181640625,
+              731.4397583007812,
+              1170.089599609375,
+              762.3057250976562
+            ],
+            "cell": null,
+            "raw_text": "3988 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 3988.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 4000.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1157.4710693359375,
+              731.4397583007812,
+              1171.28955078125,
+              762.3057250976562
+            ],
+            "cell": null,
+            "raw_text": "4000 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 4000.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K2.elevation +12 mm (3988 mm -> 4000 mm)"
+    },
+    {
+      "path": "nozzles.K4.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 5088.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1260.191162109375,
+              732.1597900390625,
+              1274.0096435546875,
+              763.0256958007812
+            ],
+            "cell": null,
+            "raw_text": "5088 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 5088.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 5100.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1261.39111328125,
+              732.1597900390625,
+              1275.2095947265625,
+              763.0256958007812
+            ],
+            "cell": null,
+            "raw_text": "5100 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 5100.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K4.elevation +12 mm (5088 mm -> 5100 mm)"
+    },
+    {
+      "path": "nozzles.K5.state",
+      "kind": "modified",
+      "old": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              42.720001220703125,
+              1548.0830078125,
+              642.876708984375,
+              1558.883056640625
+            ],
+            "cell": null,
+            "raw_text": "K5 2\" 82.5 15.85 150# ASME B16.5 LWN RF 845 Temperature Transmitter",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "deleted",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              21.0,
+              1547.9630126953125,
+              76.47671508789062,
+              1557.802978515625
+            ],
+            "cell": null,
+            "raw_text": "K5 (Deleted)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K5.state: active -> deleted"
+    },
+    {
+      "path": "nozzles.M1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 4288.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1184.591064453125,
+              188.1997833251953,
+              1198.4095458984375,
+              219.06573486328125
+            ],
+            "cell": null,
+            "raw_text": "4288 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 4288.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 4300.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1185.7911376953125,
+              184.9597930908203,
+              1199.609619140625,
+              215.82574462890625
+            ],
+            "cell": null,
+            "raw_text": "4300 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 4300.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M1.elevation +12 mm (4288 mm -> 4300 mm)"
+    },
+    {
+      "path": "nozzles.N1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 1788.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              948.4310913085938,
+              190.3598175048828,
+              962.24951171875,
+              221.22564697265625
+            ],
+            "cell": null,
+            "raw_text": "1788 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 1788.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 1800.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              949.631103515625,
+              190.3598175048828,
+              963.4495239257812,
+              221.22564697265625
+            ],
+            "cell": null,
+            "raw_text": "1800 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 1800.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N1.elevation +12 mm (1788 mm -> 1800 mm)"
+    },
+    {
+      "path": "nozzles.N2.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 10363.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1758.671142578125,
+              180.9998321533203,
+              1772.4896240234375,
+              219.54571533203125
+            ],
+            "cell": null,
+            "raw_text": "10363 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 10363.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 10375.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1759.87109375,
+              180.9998321533203,
+              1773.6895751953125,
+              219.54571533203125
+            ],
+            "cell": null,
+            "raw_text": "10375 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 10375.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N2.elevation +12 mm (10363 mm -> 10375 mm)"
+    },
+    {
+      "path": "nozzles.N3.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 10763.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1796.4710693359375,
+              730.23974609375,
+              1810.28955078125,
+              768.7857055664062
+            ],
+            "cell": null,
+            "raw_text": "10763 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 10763.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 10775.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1797.671142578125,
+              730.23974609375,
+              1811.4896240234375,
+              768.7857055664062
+            ],
+            "cell": null,
+            "raw_text": "10775 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 10775.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N3.elevation +12 mm (10763 mm -> 10775 mm)"
+    },
+    {
+      "path": "nozzles.N4.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 6338.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1378.39111328125,
+              189.3997344970703,
+              1392.2095947265625,
+              220.26568603515625
+            ],
+            "cell": null,
+            "raw_text": "6338 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 6338.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 6350.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1379.4710693359375,
+              189.3997344970703,
+              1393.28955078125,
+              220.26568603515625
+            ],
+            "cell": null,
+            "raw_text": "6350 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 6350.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N4.elevation +12 mm (6338 mm -> 6350 mm)"
+    },
+    {
+      "path": "nozzles.N6.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 8738.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1625.2310791015625,
+              187.5998077392578,
+              1639.049560546875,
+              218.46563720703125
+            ],
+            "cell": null,
+            "raw_text": "8738 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 8738.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8750.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1626.43115234375,
+              187.5998077392578,
+              1640.2496337890625,
+              218.46563720703125
+            ],
+            "cell": null,
+            "raw_text": "8750 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 8750.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.N6.elevation +12 mm (8738 mm -> 8750 mm)"
+    },
+    {
+      "path": "nozzles.K3A.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 6788.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1420.87109375,
+              188.1997833251953,
+              1434.6895751953125,
+              219.06573486328125
+            ],
+            "cell": null,
+            "raw_text": "6788 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 6788.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 6800.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1422.0711669921875,
+              188.1997833251953,
+              1435.8896484375,
+              219.06573486328125
+            ],
+            "cell": null,
+            "raw_text": "6800 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 6800.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K3A.elevation +12 mm (6788 mm -> 6800 mm)"
+    },
+    {
+      "path": "nozzles.K3B.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 7538.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1491.671142578125,
+              187.8397979736328,
+              1505.4896240234375,
+              218.70574951171875
+            ],
+            "cell": null,
+            "raw_text": "7538 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 7538.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 7550.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1492.87109375,
+              187.8397979736328,
+              1506.6895751953125,
+              218.70574951171875
+            ],
+            "cell": null,
+            "raw_text": "7550 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 7550.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K3B.elevation +12 mm (7538 mm -> 7550 mm)"
+    },
+    {
+      "path": "nozzles.K3C.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 8138.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              1548.43115234375,
+              188.4397735595703,
+              1562.2496337890625,
+              219.30572509765625
+            ],
+            "cell": null,
+            "raw_text": "8138 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 8138.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 8150.0,
+        "unit": "mm",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_81V01_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              1549.631103515625,
+              188.4397735595703,
+              1563.4495849609375,
+              219.30572509765625
+            ],
+            "cell": null,
+            "raw_text": "8150 (ordinate from the drawing reference)",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 8150.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 0 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.K3C.elevation +12 mm (8138 mm -> 8150 mm)"
+    }
+  ],
+  "text_changes": [
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "2. All the nozzles for this vessel are of Saddle type according to UW-16.1 (figure 4)",
+      "similar": "2.All the nozzles for this vessel are of Saddle type according to UW-16.1 (figure 4)",
+      "similarity": 0.9940828402366864
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "Notes: 1. All dimensions are in mm",
+      "similar": "Note: 1.All dimensions are in mm",
+      "similarity": 0.9696969696969697
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "3. Refer to drawing for Design Data,",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Weights and Foundation Loading.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "K5 2\" 82.5 15.85 150# ASME B16.5 LWN RF 845 Temperature Transmitter",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "K5 (Deleted)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "- Positions of Nozzle H1B or K5 as they are nearly at same position",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "6925",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "7000",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "108°",
+      "similar": "120°",
+      "similarity": 0.75
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "845 for K5",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "145 6855 145",
+      "similar": "145 6780 145",
+      "similarity": 0.8333333333333334
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "4 x M32 Anchors",
+      "similar": "4 x M30 Anchors",
+      "similarity": 0.9333333333333333
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "4 x M32 Anchors",
+      "similar": "4 x M30 Anchors",
+      "similarity": 0.9333333333333333
+    }
+  ],
+  "notes": []
+}

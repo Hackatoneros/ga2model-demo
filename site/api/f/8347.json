@@ -1,0 +1,4960 @@
+{
+  "tag": "BW-C-0001",
+  "from_revision": "rev1",
+  "to_revision": "rev2",
+  "changes": [
+    {
+      "path": "design.pressure",
+      "kind": "modified",
+      "old": {
+        "value": 3.432,
+        "unit": "barg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              10.986700057983398,
+              400.0631408691406,
+              137.2984619140625,
+              404.3650207519531
+            ],
+            "cell": null,
+            "raw_text": "INTERNAL DESIGN PRESSURE: 3.5 kg/ cm2(g)",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 3.717,
+        "unit": "barg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              10.986700057983398,
+              399.2161560058594,
+              138.99081420898438,
+              403.5171203613281
+            ],
+            "cell": null,
+            "raw_text": "INTERNAL DESIGN PRESSURE: 3.79 (3.72) kg/ cm2 (bar)",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 0.285,
+      "unit": "barg",
+      "disciplines": [
+        "mechanical",
+        "process"
+      ],
+      "summary": "design.pressure +0.285 barg (3.432 barg -> 3.717 barg)"
+    },
+    {
+      "path": "weights.empty",
+      "kind": "modified",
+      "old": {
+        "value": 78935.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              408.6394958496094,
+              471.44830322265625,
+              511.3461608886719,
+              475.49749755859375
+            ],
+            "cell": null,
+            "raw_text": "Empty Weight: 78935 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 74330.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              408.6394958496094,
+              471.44708251953125,
+              511.34454345703125,
+              475.49627685546875
+            ],
+            "cell": null,
+            "raw_text": "Empty Weight: 74330 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -4605.0,
+      "unit": "kg",
+      "disciplines": [
+        "civil",
+        "structural"
+      ],
+      "summary": "weights.empty -4605 kg (78935 kg -> 74330 kg)"
+    },
+    {
+      "path": "weights.operating",
+      "kind": "modified",
+      "old": {
+        "value": 87165.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              408.6394958496094,
+              479.542236328125,
+              511.34088134765625,
+              483.5914306640625
+            ],
+            "cell": null,
+            "raw_text": "Operating Weight: 87165 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 89835.0 kg (GAD_BW-C-0001_rev1.pdf)",
+          "ok: empty < operating"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 94624.0,
+        "unit": "kg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              408.6394958496094,
+              479.542236328125,
+              511.33966064453125,
+              483.5914306640625
+            ],
+            "cell": null,
+            "raw_text": "Operating Weight: 94624 (Kg):",
+            "method": "pdf_text",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "conflict: 124438.0 kg (GAD_BW-C-0001_rev2.pdf)",
+          "ok: empty < operating"
+        ],
+        "review": "draft"
+      },
+      "delta": 7459.0,
+      "unit": "kg",
+      "disciplines": [
+        "civil",
+        "structural"
+      ],
+      "summary": "weights.operating +7459 kg (87165 kg -> 94624 kg)"
+    },
+    {
+      "path": "nozzles.A1.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8564147949219,
+              506.461181640625,
+              511.5136413574219,
+              510.0610656738281
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A1.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.A2.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8819274902344,
+              511.7562561035156,
+              511.5442199707031,
+              515.3561401367188
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A2.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.A3.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 180.0,
+        "unit": "deg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              529.1557006835938,
+              332.2926330566406,
+              544.367919921875,
+              336.1896667480469
+            ],
+            "cell": null,
+            "raw_text": "A3 180º",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 0.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              536.6557006835938,
+              178.13021850585938,
+              540.9263916015625,
+              197.66171264648438
+            ],
+            "cell": null,
+            "raw_text": "A3: 0° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              536.6557006835938,
+              178.13021850585938,
+              540.9263916015625,
+              182.0246124267578
+            ],
+            "cell": null,
+            "raw_text": "A3: 0° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 0.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -180.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A3.orientation -180 deg (180 deg -> 0 deg)"
+    },
+    {
+      "path": "nozzles.A3.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8633117675781,
+              517.0520629882812,
+              511.5256042480469,
+              520.6519775390625
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A3.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.A6.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 299.5,
+        "unit": "deg",
+        "confidence": 0.55,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              576.9127807617188,
+              43.206512451171875,
+              581.1834716796875,
+              47.10090637207031
+            ],
+            "cell": null,
+            "raw_text": "A6: 299.5° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 299.5,
+            "original_unit": "deg",
+            "view_bbox": [
+              607.6084084893159,
+              132.1577246927224,
+              874.6347322883576,
+              399.1840484917639
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 10.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              548.9027709960938,
+              181.43531799316406,
+              554.1962280273438,
+              192.2377166748047
+            ],
+            "cell": null,
+            "raw_text": "A6: 10° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              549.7498168945312,
+              181.43531799316406,
+              554.0205078125,
+              185.3297119140625
+            ],
+            "cell": null,
+            "raw_text": "A6: 10° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 9.7,
+            "original_unit": "deg",
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -289.5,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.A6.orientation -289.5 deg (299.5 deg -> 10 deg)"
+    },
+    {
+      "path": "nozzles.B1.state",
+      "kind": "modified",
+      "old": {
+        "value": "hold",
+        "unit": null,
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              413.046142578125,
+              538.196044921875,
+              607.865966796875,
+              542.429443359375
+            ],
+            "cell": null,
+            "raw_text": "B1 1 1 12\" (HOLD) WN RF ASME B16.5 300# Sch 80 1 Refer Drwg. Overhead Vapor Outlet",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "active",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              394.016357421875,
+              538.2339477539062,
+              588.8475952148438,
+              541.8338623046875
+            ],
+            "cell": null,
+            "raw_text": "B1 1 12\" WN RF ASME B16.5 300# Sch 80 Refer Drwg. Overhead Vapor Outlet",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B1.state: hold -> active"
+    },
+    {
+      "path": "nozzles.B1.size_dn",
+      "kind": "modified",
+      "old": {
+        "value": 25.0,
+        "unit": "DN",
+        "confidence": 0.6,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              441.1415100097656,
+              538.2291259765625,
+              459.2584228515625,
+              542.429443359375
+            ],
+            "cell": null,
+            "raw_text": "1 12\" (HOLD)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 300.0,
+        "unit": "DN",
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              429.4034423828125,
+              538.2339477539062,
+              434.6598815917969,
+              541.8338623046875
+            ],
+            "cell": null,
+            "raw_text": "12\"",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "ok: standard DN"
+        ],
+        "review": "draft"
+      },
+      "delta": 275.0,
+      "unit": "DN",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B1.size_dn +275 DN (25 DN -> 300 DN)"
+    },
+    {
+      "path": "nozzles.B1.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.84130859375,
+              538.2339477539062,
+              511.5003356933594,
+              541.8338623046875
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B1.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.B2.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 3100.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              681.992919921875,
+              125.95665740966797,
+              693.9876708984375,
+              142.93853759765625
+            ],
+            "cell": null,
+            "raw_text": "B2: EL. - 1500",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": -1500.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 3400.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              676.44091796875,
+              125.9565200805664,
+              687.9696655273438,
+              142.93734741210938
+            ],
+            "cell": null,
+            "raw_text": "B2: EL. - 1200",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": -1200.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm"
+        ],
+        "review": "draft"
+      },
+      "delta": 300.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B2.elevation +300 mm (3100 mm -> 3400 mm)"
+    },
+    {
+      "path": "nozzles.B2.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH120",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              500.8228759765625,
+              543.4898071289062,
+              512.395263671875,
+              547.0897216796875
+            ],
+            "cell": null,
+            "raw_text": "Sch 120",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B2.schedule first stated in rev2: SCH120"
+    },
+    {
+      "path": "nozzles.B3.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8741760253906,
+              548.784912109375,
+              511.53533935546875,
+              552.3848266601562
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.B3.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.L1.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L1.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L2.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L2.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L2.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 70.0,
+        "unit": "deg",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "not found; turned to clear the nozzles there",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 220.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              511.73870849609375,
+              306.01953125,
+              515.627685546875,
+              309.9139099121094
+            ],
+            "cell": null,
+            "raw_text": "L2: 220° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 220.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.568359375,
+              296.2294616699219,
+              515.627685546875,
+              309.9139099121094
+            ],
+            "cell": null,
+            "raw_text": "L2: 220° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L2.orientation first stated in rev2: 220 deg"
+    },
+    {
+      "path": "nozzles.L3.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L3.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L3.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 335.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              510.4243469238281,
+              203.0473175048828,
+              517.7088623046875,
+              214.14576721191406
+            ],
+            "cell": null,
+            "raw_text": "L3: 335° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              511.3996887207031,
+              203.0473175048828,
+              515.2882690429688,
+              206.94171142578125
+            ],
+            "cell": null,
+            "raw_text": "L3: 335° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 335.1,
+            "original_unit": "deg",
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 130.0,
+        "unit": "deg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              583.3529052734375,
+              288.7303161621094,
+              598.4725341796875,
+              292.66778564453125
+            ],
+            "cell": null,
+            "raw_text": "130° L3",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -205.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L3.orientation -205 deg (335 deg -> 130 deg)"
+    },
+    {
+      "path": "nozzles.L4.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L4.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L4.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 335.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              510.4243469238281,
+              194.2753143310547,
+              517.7088623046875,
+              214.14576721191406
+            ],
+            "cell": null,
+            "raw_text": "L4: 335° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              511.3996887207031,
+              194.2753143310547,
+              515.2882690429688,
+              198.16970825195312
+            ],
+            "cell": null,
+            "raw_text": "L4: 335° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 335.1,
+            "original_unit": "deg",
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 130.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              594.5839233398438,
+              280.00140380859375,
+              598.4725341796875,
+              283.8957824707031
+            ],
+            "cell": null,
+            "raw_text": "L4: 130° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 130.1,
+            "original_unit": "deg",
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              583.3529052734375,
+              280.00140380859375,
+              598.4725341796875,
+              292.62469482421875
+            ],
+            "cell": null,
+            "raw_text": "L4: 130° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -205.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L4.orientation -205 deg (335 deg -> 130 deg)"
+    },
+    {
+      "path": "nozzles.L5.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L5.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L5.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 25.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              568.5228271484375,
+              208.0473175048828,
+              572.4114379882812,
+              211.94171142578125
+            ],
+            "cell": null,
+            "raw_text": "L5: 25° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 24.9,
+            "original_unit": "deg",
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              561.148681640625,
+              208.0473175048828,
+              572.4114379882812,
+              217.62071228027344
+            ],
+            "cell": null,
+            "raw_text": "L5: 25° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 37.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              577.1666870117188,
+              199.36032104492188,
+              581.0552978515625,
+              203.2547149658203
+            ],
+            "cell": null,
+            "raw_text": "L5: 37° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 36.9,
+            "original_unit": "deg",
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              570.9376831054688,
+              199.36032104492188,
+              581.0552978515625,
+              210.41671752929688
+            ],
+            "cell": null,
+            "raw_text": "L5: 37° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 12.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L5.orientation +12 deg (25 deg -> 37 deg)"
+    },
+    {
+      "path": "nozzles.L6.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L6.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L6.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 25.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              561.148681640625,
+              199.2753143310547,
+              572.4114379882812,
+              217.62071228027344
+            ],
+            "cell": null,
+            "raw_text": "L6: 25° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              568.5228271484375,
+              199.2753143310547,
+              572.4114379882812,
+              203.16970825195312
+            ],
+            "cell": null,
+            "raw_text": "L6: 25° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 24.9,
+            "original_unit": "deg",
+            "view_bbox": [
+              474.72437475293924,
+              199.60807480188356,
+              606.8493588595529,
+              331.7330589084972
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 10.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              548.9027709960938,
+              188.34332275390625,
+              565.0372924804688,
+              192.61871337890625
+            ],
+            "cell": null,
+            "raw_text": "L6: 10° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -15.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L6.orientation -15 deg (25 deg -> 10 deg)"
+    },
+    {
+      "path": "nozzles.L7.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L7.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L7.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 299.5,
+        "unit": "deg",
+        "confidence": 0.55,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              605.346923828125,
+              251.9064178466797,
+              609.2355346679688,
+              255.80081176757812
+            ],
+            "cell": null,
+            "raw_text": "L7: 299.5° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 299.5,
+            "original_unit": "deg",
+            "view_bbox": [
+              607.6084084893159,
+              132.1577246927224,
+              874.6347322883576,
+              399.1840484917639
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 73.0,
+        "unit": "deg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              591.7868041992188,
+              233.8544158935547,
+              604.2355346679688,
+              238.08505249023438
+            ],
+            "cell": null,
+            "raw_text": "73° L7",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -226.5,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L7.orientation -226.5 deg (299.5 deg -> 73 deg)"
+    },
+    {
+      "path": "nozzles.L8.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L8.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.L9.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L9.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    },
+    {
+      "path": "nozzles.M1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 19380.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "no elevation read: half the shell",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 33560.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              74.46697998046875,
+              41.80811309814453,
+              81.82945251464844,
+              69.9647445678711
+            ],
+            "cell": null,
+            "raw_text": "M1: EL. + 28960",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 28960.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M1.elevation first stated in rev2: 33560 mm"
+    },
+    {
+      "path": "nozzles.M1.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M1.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.M2.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M2.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.M3.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M3.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.M4.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M4.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.M5.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M5.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.M6.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH40",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.8721923828125,
+              564.6713256835938,
+              511.53631591796875,
+              568.271240234375
+            ],
+            "cell": null,
+            "raw_text": "Sch 40",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.M6.schedule first stated in rev2: SCH40"
+    },
+    {
+      "path": "nozzles.P1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 19380.0,
+        "unit": "mm",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "no elevation read: half the shell",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 33940.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              67.0277099609375,
+              41.80811309814453,
+              71.44747924804688,
+              69.96772003173828
+            ],
+            "cell": null,
+            "raw_text": "P1: EL. + 29340",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 29340.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.P1.elevation first stated in rev2: 33940 mm"
+    },
+    {
+      "path": "nozzles.P1.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 0.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              146.84300231933594,
+              197.7923126220703,
+              151.11367797851562,
+              210.2019805908203
+            ],
+            "cell": null,
+            "raw_text": "P1: 0° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              84.9449833778586,
+              201.415425540287,
+              213.4636320041177,
+              329.93407416654605
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              146.84300231933594,
+              197.7923126220703,
+              151.11367797851562,
+              201.68670654296875
+            ],
+            "cell": null,
+            "raw_text": "P1: 0° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 0.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              84.9449833778586,
+              201.415425540287,
+              213.4636320041177,
+              329.93407416654605
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 324.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              111.03589630126953,
+              200.92831420898438,
+              115.30657958984375,
+              204.8227081298828
+            ],
+            "cell": null,
+            "raw_text": "P1: 324° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 323.9,
+            "original_unit": "deg",
+            "view_bbox": [
+              84.93733413713306,
+              188.39345575477782,
+              213.4715999682063,
+              316.92772158585103
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              111.03589630126953,
+              200.92831420898438,
+              120.31137084960938,
+              211.81471252441406
+            ],
+            "cell": null,
+            "raw_text": "P1: 324° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              84.93733413713306,
+              188.39345575477782,
+              213.4715999682063,
+              316.92772158585103
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 324.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.P1.orientation +324 deg (0 deg -> 324 deg)"
+    },
+    {
+      "path": "nozzles.P3.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 190.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              343.4653015136719,
+              324.7925109863281,
+              347.7359619140625,
+              328.6868896484375
+            ],
+            "cell": null,
+            "raw_text": "P3: 190° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 190.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              290.111423872019,
+              198.9411309072761,
+              423.5307271465833,
+              332.3604341818404
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              343.4653015136719,
+              318.5205078125,
+              352.9105224609375,
+              328.6868896484375
+            ],
+            "cell": null,
+            "raw_text": "P3: 190° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              290.111423872019,
+              198.9411309072761,
+              423.5307271465833,
+              332.3604341818404
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 211.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              327.0242919921875,
+              306.613525390625,
+              331.2949523925781,
+              310.5079040527344
+            ],
+            "cell": null,
+            "raw_text": "P3: 211° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 211.0,
+            "original_unit": "deg",
+            "view_bbox": [
+              290.28435435893357,
+              185.98021828777786,
+              423.5892109792916,
+              319.28507490813587
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          },
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              326.685302734375,
+              299.2395324707031,
+              333.9697570800781,
+              310.5079040527344
+            ],
+            "cell": null,
+            "raw_text": "P3: 211° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              290.28435435893357,
+              185.98021828777786,
+              423.5892109792916,
+              319.28507490813587
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": 21.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.P3.orientation +21 deg (190 deg -> 211 deg)"
+    },
+    {
+      "path": "nozzles.U1.elevation",
+      "kind": "modified",
+      "old": {
+        "value": 4900.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              646.4088745117188,
+              126.54972839355469,
+              652.5261840820312,
+              151.93760681152344
+            ],
+            "cell": null,
+            "raw_text": "U1: EL. + 300",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 300.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 4920.0,
+        "unit": "mm",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              647.0438842773438,
+              126.50764465332031,
+              652.1461791992188,
+              151.93760681152344
+            ],
+            "cell": null,
+            "raw_text": "U1: EL. + 320",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "tangent",
+            "original_value": 320.0,
+            "original_unit": "mm",
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": "bottom_tl",
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1",
+          "reference conversion: tangent -> canonical, offset 4600 mm",
+          "ok: inside shell"
+        ],
+        "review": "draft"
+      },
+      "delta": 20.0,
+      "unit": "mm",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.U1.elevation +20 mm (4900 mm -> 4920 mm)"
+    },
+    {
+      "path": "nozzles.U1.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 135.0,
+        "unit": "deg",
+        "confidence": 0.82,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              575.302734375,
+              301.1045227050781,
+              590.6323852539062,
+              305.0850830078125
+            ],
+            "cell": null,
+            "raw_text": "135° U1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": 0.0,
+        "unit": "deg",
+        "confidence": 0.8,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              515.8917236328125,
+              193.76731872558594,
+              540.4288330078125,
+              198.2967071533203
+            ],
+            "cell": null,
+            "raw_text": "U1: 0° written beside its bubble",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": [
+              473.86970829348695,
+              185.6838867027426,
+              607.827109681349,
+              319.6412880906047
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": -135.0,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.U1.orientation -135 deg (135 deg -> 0 deg)"
+    },
+    {
+      "path": "nozzles.U1.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.86572265625,
+              575.2622680664062,
+              511.5240783691406,
+              578.8621826171875
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.U1.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.V1.orientation",
+      "kind": "modified",
+      "old": {
+        "value": 0.0,
+        "unit": "deg",
+        "confidence": 0.2,
+        "sources": [
+          {
+            "document": "(default)",
+            "page": null,
+            "bbox": null,
+            "cell": null,
+            "raw_text": "not found",
+            "method": "default",
+            "component": null,
+            "region_kind": null,
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": 324.0,
+        "unit": "deg",
+        "confidence": 0.85,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              106.6708984375,
+              226.3113250732422,
+              110.94157409667969,
+              230.20571899414062
+            ],
+            "cell": null,
+            "raw_text": "V1: 324° from radial stub and labelled view axes",
+            "method": "vector",
+            "component": "nozzle",
+            "region_kind": "drawing",
+            "reference": "plan_zero",
+            "original_value": 323.9,
+            "original_unit": "deg",
+            "view_bbox": [
+              84.93733413713306,
+              188.39345575477782,
+              213.4715999682063,
+              316.92772158585103
+            ],
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": "deg",
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.V1.orientation first stated in rev2: 324 deg"
+    },
+    {
+      "path": "nozzles.V1.schedule",
+      "kind": "modified",
+      "old": {
+        "value": null,
+        "unit": null,
+        "confidence": 0.0,
+        "sources": [],
+        "checks": [],
+        "review": "draft"
+      },
+      "new": {
+        "value": "SCH80",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              501.88287353515625,
+              580.557373046875,
+              511.5440673828125,
+              584.1572875976562
+            ],
+            "cell": null,
+            "raw_text": "Sch 80",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.V1.schedule first stated in rev2: SCH80"
+    },
+    {
+      "path": "nozzles.L10.service",
+      "kind": "modified",
+      "old": {
+        "value": "Level Instruments / Standpipe (L7/ L8) 1",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev1.pdf",
+            "page": 1,
+            "bbox": [
+              563.2203369140625,
+              559.373779296875,
+              622.6690063476562,
+              563.4054565429688
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8) 1",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "new": {
+        "value": "Level Instruments / Standpipe (L7/ L8)",
+        "unit": null,
+        "confidence": 0.88,
+        "sources": [
+          {
+            "document": "GAD_BW-C-0001_rev2.pdf",
+            "page": 1,
+            "bbox": [
+              544.1953125,
+              559.37548828125,
+              599.728271484375,
+              562.9754028320312
+            ],
+            "cell": null,
+            "raw_text": "Level Instruments / Standpipe (L7/ L8)",
+            "method": "pdf_text",
+            "component": "nozzle",
+            "region_kind": "nozzle_schedule",
+            "reference": null,
+            "original_value": null,
+            "original_unit": null,
+            "view_bbox": null,
+            "endpoints": [],
+            "datum": null,
+            "notes": []
+          }
+        ],
+        "checks": [
+          "sources agree: 1"
+        ],
+        "review": "draft"
+      },
+      "delta": null,
+      "unit": null,
+      "disciplines": [
+        "piping",
+        "mechanical"
+      ],
+      "summary": "nozzles.L10.service: Level Instruments / Standpipe (L7/ L8) 1 -> Level Instruments / Standpipe (L7/ L8)"
+    }
+  ],
+  "text_changes": [
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "50 100",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "A2 P1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "P1 M1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "A3 (HOLD)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1050 TO ‰ 950 TO ‰",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "950 TO ‰",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "950 TO ‰ 1050 TO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "1670 700",
+      "similar": "1000 1670 700",
+      "similarity": 0.7619047619047619
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1000",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1st TRAY",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "1 1 1 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "V1 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "modified",
+      "page": 1,
+      "text": "TOP VIEW / VISTA SUPERIOR",
+      "similar": "1 TOP VIEW / VISTA SUPERIOR",
+      "similarity": 0.9615384615384616
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "135°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "37° 45°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "337°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "335°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "950 TO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "130°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "removed",
+      "page": 1,
+      "text": "190°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "211°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "11,25°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "22,5°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "(TYP.)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "324°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "296°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TAILING LUG",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DOCUMENT NAME OCUMENT Nº OCUMENT Nº",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "GENERAL ARRANGEMENT WITH DIMENSIONS AND LOADING DATA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MANHOLE COVER & HINGE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "GENERAL DISPOSITION OF INTERNALS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNALS DETAIL DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNALS DETAIL DRAWING II",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT TEMPLATE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INSULATION SUPPORTS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PLATFORM AND LADDER DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PLATFORM AND LADDER CLIPS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PIPING SUPPORT CLIPS DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NAMEPLATE DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TRANSPORT DRAWING",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "162°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "342°",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TRUNNION",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TRUNNION",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HEADS FONDOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL CUERPO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORGINGS FORJAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE PIPE / PLATE TUBERIA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ELBOWS CODOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE FLANGES BRIDAS DE CONEXIONES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL ATTACHMENT ELEMENTOS EXTERNOS SOLDADOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL SUPPORT RINGS ANILLOS DE SOPORTE INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL PIPE TUBERIA INTERNA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLANGE GASKETS JUNTAS DE BRIDAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLANGE BOLTS PERNOS DE BRIDAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLANGE NUTS TUERCAS DE BRIDAS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL BOLTS PERNOS INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL NUTS TUERCAS INTERNOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BASE RING AND CHAIR ANILLO FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ANCHOR BOLTS (BY OTHERS PERNOS DE ANCLAJE (POR OTROS)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "S355-JR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr.60N + SA-516 Gr.70",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "S-275 JR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SS316L Spiral Wound Graphite filled with",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "3mm SS316L inner ring and CS outer ring",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-193 Gr.B7",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-194 Gr.2H",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MATERIAL SPECIFICATION",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr.60N + Clad UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr.60N + Clad UNS S32205",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-105N + W.O. / SA-266 Gr.2 + W.O.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-106 Gr.B + W.O. / SA-516 Gr.60N + W.O.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-234 WPB + W.O.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-105N + W.O. / SA-266 Gr.2 + W.O.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SA-516 Gr.60N",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE QUANTITY NOMINAL SIZE TYPE FACE FLANGE STANDARD RATING SCHEDULE THICKNESS PROJECTION DESCRIPTION REMARKS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A1 1 3\" WN RF ASME B16.5 300# Sch 80 950 Sour Water Inlet W/ Inlet Device",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A2 1 3\" WN RF ASME B16.5 300# Sch 80 950 Pump Around Inlet from BW-E-0003 W/ Liquid Device",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A3 1 10\" WN RF ASME B16.5 300# Sch 80 1000 BW-E-0004 Reboiler Vapor Return Inlet",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A4 1 6\" WN RF ASME B16.5 300# Sch STD 950 BW-E-0004 Reboiler Liquid Return Inlet",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A5 1 2\" LWN RF ASME B16.5 300# 16.6 mm 950 BW-P-0001A/ B Minimum Flow Return Inlet",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A6 1 2\" LWN RF ASME B16.5 300# 16.6 mm 950 Caustic Inlet from BW-P-0003A/ B",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B1 1 12\" WN RF ASME B16.5 300# Sch 80 Refer Drwg. Overhead Vapor Outlet",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B2 1 4\" WN RF ASME B16.5 300# Sch 120 1200 Stripped Sour Vapor Outlet W/ Vortex Breaker",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B3 1 8\" WN RF ASME B16.5 300# Sch 80 950 BW-E-0004 Reboiler Draw-Off W/ Vortex Breaker",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B4 1 6\" WN RF ASME B16.5 300# Sch STD 950 BW-P-0002A/ B Pump Around Outlet W/ Vortex Breaker",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L1-10 10 2\" LWN RF ASME B16.5 300# 16.6 mm 950 Level Instruments / Standpipe (L7/ L8)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "M1-6 6 24\" WN RF ASME B16.5 300# Sch 40 1050 Manholes W/ Blind & Davit",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "P1-3 3 2\" LWN RF ASME B16.5 300# 16.6 mm 950 Pressure Instruments",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "U1 1 3\" WN RF ASME B16.5 300# Sch 80 950 Utility Connection",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "V1 1 3\" WN RF ASME B16.5 300# Sch 80 Refer Drwg. Vent W/ Blind",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Fabrication Weight (Kg): 45440",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Transport Weight (Kg): 46540",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Lifting Weight (Kg): 66030",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Empty Weight (Kg): 74330",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Operating Weight (Kg): 94624",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Operating Weight - Upset Case (Kg): 124438",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Field Hydrotest Weight (Kg): 117989",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Fabrication Weight + Piping + Ladders + Platforms + Insulation",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Lifting Weight + Valves + Fireproofing + Packing + Trays + Inert Balls/ Catalyst (and",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "removable internals)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Empty Weight + Operating liquid weight (up to bottom tray)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Empty Weight + Upset Operating liquid weight",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Empty Weight + Full of water",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WEIGHT & CAPACITY",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Shell + Heads + Nozzles + Equipment Supports + Internal Welded Attachments",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "+Platform Clips + Ladder Clips + Piping Clips + Ext. Pressure stiffener rings",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "Fabrication Weight + Transport Saddles + transport appurtenances",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VESSEL UNITS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "LOINTEK REFERENCE REFERENCIA LOINTEK",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CLIENT REFERENCE CLIENT REFERENCE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESCRIPTION DESCRIPCIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESIGN CODE CÓDIGO DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SPECIAL SERVICE SERVICIO ESPECIAL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FATIGUE LOADS N/ A CARGAS A FATIGA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL DESIGN PRESSURE 3.79 (3.72) kg/ cm2 (bar) PRESIÓN INTERIOR DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INTERNAL DESIGN TEMPERATURE 150 ºC TEMPERATURA DE DISEÑO A PRESIÓN INTERIOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL DESIGN PRESSURE FV kg/ cm2 (bar) PRESIÓN EXTERIOR DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EXTERNAL DESIGN TEMPERATURE 150 ºC TEMPERATURA DE DISEÑO A PRESIÓN EXTERIOR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MINIMUM DESIGN METAL TEMPERATURE -10 ºC at 3.5 kg/ cm2 ºC TEMPERATURA DE DISEÑO MÍNIMA DEL METAL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MAXIMUM ALLOWABLE WORKING PRESSURE 19 (18.64) kg/ cm2 (bar) PRESIÓN MÁXIMA DE TRABAJO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "TEMPERATURE FOR MAWP 150 ºC TEMPERATURA DE MAWP",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HYDROSTATIC TEST PRESSURE WORKSHOP (htal.) 8.4 (8.24) kg/ cm2 (bar) PRESIÓN DE PRUEBA HIDRAULICA TALLER (htal.)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "HYDROSTATIC TEST PRESSURE FIELD 5.42 (5.31) kg/ cm2 (bar) PRESIÓN DE PRUEBA HIDRAULICA CAMPO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FLUID FLUIDO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL AND HEADS CORROSION N/ A (CLAD) mm CORROSION CUERPO Y FONDOS",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT CORROSION 1.5 mm CORROSION FALDON",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ANCHOR BOLTS CORROSION 3 (DIA) mm CORROSION PERNOS ANCLAJE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REMOVABLE INTERNAL CORROSION (CS) 1.6 (Each face) mm CORROSION INTERNOS REMOVIBLES (A.C)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "REMOVABLE INTERNAL CORROSION (SS) 0 mm CORROSION INTERNOS REMOVIBLES (A.I)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WELDED INTERNAL CORROSION (CS) 3.2 (Each face) CORROSION INTERNOS SOLDADOS (A.C)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WELDED INTERNAL CORROSION (DUPLEX SS) 0 mm CORROSION INTERNOS SOLDADOS (A.I)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VOLUME 37.14 (37140) m3 (l) VOLUMEN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "RADIOGRAPHIC EXAMINATION EXAMEN RADIOGRAFICO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "JOINT EFFICIENCY 1 EFICIENCIA DE UNIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OPERATING PRESSURE 1.1 (1.02) kg/ cm2 (bar) PRESION DE OPERACIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OPERATING TEMPERATURE 125 ºC TEMPERATURA DE OPERACIÓN",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "POST WELD HEAT TREATMENT TRATAMIENTO TERMICO POST SOLDADURA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "MATERIAL IMPACT TEST IMPACTOS A LOS MATERIALES",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASME STAMP ESTAMPADO ASME",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NATIONAL BOARD REGISTRATION REGISTRO DEL NATIONAL BOARD",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CE STAMP (PED DIRECTIVE 2014/ 68) MARCADO CE (PED DIRECTIVA 2014/ 68)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PED CATEGORY / MODULE PED CATEGORIA / MODULO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "PAINT PINTURA",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "INSULATION AISLAMIENTO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FIREPROOFING IGNIFUGADO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SEISMIC LOADS CARGAS DE SISMO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WIND LOADS CARGAS DE VIENTO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "WET H2S",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "H2O+H2S+NH3+CO2",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SOUR WATER STRIPPER",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "DESIGN DATA / DATOS DE DISEÑO",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "1700404",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "BW-C-001",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASME VIII DIV 1 ED. 2023",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ASCE-7-22-BASIC WIND SPEED & EXPOSURE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "CATEGORY: 45 m/ s, C",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FEED-ESP-2201BI01A-L-002 / 1700404-PPS-001",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SHELL : SYSTEM 4",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "SKIRT : SYSTEM 1",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "100 mm / H0T 200 kg/ m3",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "50 mm IN / 50mm OUT / 2400 kg/ m3",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "EUROCODE-8 with NCSR-22",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "ag=0.1794, S=1.27, TB=0.08905, Tc=0.44525",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "IV / G",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FULL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "P Vc/ F1 Vl/ F2 Mc/ M1 Ml/ M2 Mt FR MR",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "N N N kN.m kN.m kN.m N kN.m",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B1 10689.6 - - - - 18.83 18515.6 18.83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B2 2157.5 - - - - 1.54 3746.3 1.54",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE LOADS SHOWN ON THIS TABLE CORRESPONDS TO DESIGN LOADS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORCES AND MOMENTS ARE APPLIED ON NOZZLE INTERSECTION WITH SHELL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "±FA ±FC ±FL ±MC ±ML ±MT",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "N N N kN.m kN.m kN.m",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A1 1520.1 1863.3 1863.3 0.58 0.58 0.83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A2 1520.1 1863.3 1863.3 0.58 0.58 0.83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A3 10934.8 13416 13416 11.90 11.90 16.82",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A4 4609.3 5639 5639 3.44 3.44 4.86",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A5 980.7 1225.9 1225.9 0.25 0.25 0.35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "A6 980.7 1225.9 1225.9 0.25 0.25 0.35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B3 6031.3 7404.3 7404.3 5.71 5.71 8.07",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "B4 4609.3 5639 5639 3.44 3.44 4.86",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "U1 1520.1 1863.3 1863.3 0.58 0.58 0.83",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L7 980.7 1225.9 1225.9 0.25 0.25 0.35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "L8 980.7 1225.9 1225.9 0.25 0.25 0.35",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "NOZZLE LOADS SHOWN ON THIS TABLE CORRESPONDS TO DESIGN LOADS.",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "FORCES AND MOMENTS ARE APPLIED ON NOZZLE INTERSECTION WITH SHELL",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "V (N) M (kN x m) V (N) M (kN x m)",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "VACÍO / EMPTY 78135 1592.42 131046 2586.31",
+      "similar": "",
+      "similarity": 0.0
+    },
+    {
+      "kind": "added",
+      "page": 1,
+      "text": "OPERACIÓN / OPERATING 157600 3757.2 133845 2751.65",
+      "similar": "",
+      "similarity": 0.0
+    }
+  ],
+  "notes": [
+    "18 value(s) first stated in rev2: not read in rev1, either left open there or missed by the reading; check before treating them as design changes"
+  ]
+}
